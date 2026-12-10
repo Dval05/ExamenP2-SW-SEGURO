@@ -1,0 +1,43 @@
+spring:
+  application:
+    name: order
+  datasource:
+    url: ${SPRING_DATASOURCE_URL:jdbc:mysql://localhost:3306/order_db}
+    username: ${SPRING_DATASOURCE_USERNAME:order_app}
+    password: ${SPRING_DATASOURCE_PASSWORD:}
+    hikari:
+      maximum-pool-size: 10
+      connection-timeout: 3000
+  jpa:
+    open-in-view: false
+    hibernate:
+      ddl-auto: validate
+  jackson:
+    mapper:
+      allow-coercion-of-scalars: false
+    parser:
+      strict-duplicate-detection: true
+    deserialization:
+      fail-on-unknown-properties: true
+      accept-float-as-int: false
+management:
+  endpoints:
+    web:
+      exposure:
+        include: health
+  endpoint:
+    health:
+      show-details: never
+server:
+  error:
+    include-message: never
+    include-stacktrace: never
+  tomcat:
+    threads:
+      max: 50
+    max-connections: 200
+    connection-timeout: 5s
+orders:
+  users-url: ${USER_SERVICE_URL:http://localhost:3001}
+  products-url: ${PRODUCT_SERVICE_URL:http://localhost:8000}
+  rate-limit: ${ORDER_RATE_LIMIT:120}

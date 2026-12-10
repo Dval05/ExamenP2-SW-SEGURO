@@ -1,0 +1,39 @@
+name: Seguridad e integridad de ordenes
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  verify:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+          cache: maven
+          cache-dependency-path: order/pom.xml
+      - name: Pruebas con MySQL real y dependencias HTTP controladas
+        working-directory: order
+        run: bash mvnw -B verify
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: evidencias-ordenes
+          path: order/target/surefire-reports/
+
+  users-auth:
+    runs-on: ubuntu-latest
+    defaults:
+      run:
+        working-directory: ms-users-nestjs
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '24'
+          cache: npm
+          cache-dependency-path: ms-users-nestjs/package-lock.json
+      - run: npm ci
+      - run: npm test -- src/auth/auth.controller.spec.ts
+      - run: npm run build

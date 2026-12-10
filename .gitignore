@@ -1,0 +1,14 @@
+.env
+.env.*
+!.env.example
+/usuarios-demo.txt
+/credentials/
+client_secret_*.json
+
+**/node_modules/
+**/target/
+**/__pycache__/
+**/.venv/
+**/.next/
+**/dist/
+.work/
