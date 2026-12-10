@@ -1,0 +1,287 @@
+ Image secureshop-examen-p2-frontend Building 
+ Image secureshop-examen-p2-gateway Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 3.02kB done
+#1 DONE 0.0s
+
+#2 [gateway internal] load build definition from Dockerfile
+#2 transferring dockerfile: 142B 0.0s done
+#2 DONE 0.1s
+
+#3 [frontend internal] load build definition from Dockerfile
+#3 transferring dockerfile: 688B 0.0s done
+#3 DONE 0.1s
+
+#4 [gateway internal] load metadata for docker.io/library/traefik:v3.6
+#4 ...
+
+#5 [auth] library/traefik:pull token for registry-1.docker.io
+#5 DONE 0.0s
+
+#6 [frontend internal] load metadata for docker.io/library/node:24-bookworm-slim
+#6 DONE 0.7s
+
+#7 [frontend internal] load .dockerignore
+#7 transferring context: 101B 0.0s done
+#7 DONE 0.1s
+
+#8 [frontend build 1/6] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#8 resolve docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8 0.0s done
+#8 DONE 0.0s
+
+#9 [frontend build 2/6] WORKDIR /app
+#9 CACHED
+
+#10 [frontend internal] load build context
+#10 ...
+
+#4 [gateway internal] load metadata for docker.io/library/traefik:v3.6
+#4 DONE 2.2s
+
+#11 [gateway internal] load .dockerignore
+#11 transferring context: 2B done
+#11 DONE 0.0s
+
+#12 [gateway 1/3] FROM docker.io/library/traefik:v3.6@sha256:31267173a15b4944e797a76ffd9c419707c8d8b32fe5b610f80cd0cfa05f372d
+#12 resolve docker.io/library/traefik:v3.6@sha256:31267173a15b4944e797a76ffd9c419707c8d8b32fe5b610f80cd0cfa05f372d 0.0s done
+#12 DONE 0.0s
+
+#10 [frontend internal] load build context
+#10 ...
+
+#13 [gateway internal] load build context
+#13 transferring context: 1.49kB 0.0s done
+#13 DONE 0.1s
+
+#12 [gateway 1/3] FROM docker.io/library/traefik:v3.6@sha256:31267173a15b4944e797a76ffd9c419707c8d8b32fe5b610f80cd0cfa05f372d
+#12 DONE 0.1s
+
+#10 [frontend internal] load build context
+#10 transferring context: 23.03MB 1.8s done
+#10 DONE 1.9s
+
+#12 [gateway 1/3] FROM docker.io/library/traefik:v3.6@sha256:31267173a15b4944e797a76ffd9c419707c8d8b32fe5b610f80cd0cfa05f372d
+#12 sha256:de5cbc80675333dc60401fb660b745051dc25e67ae5c407179ae582b54b71aec 0B / 369B 0.2s
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 0B / 50.49MB 0.2s
+#12 sha256:43865a9fef033d9d6f86da75b64ef9882d7d8092199d1d7e2f9aba44ce73384b 0B / 408.10kB 0.2s
+#12 ...
+
+#14 [frontend build 3/6] COPY package.json package-lock.json ./
+#14 DONE 0.1s
+
+#12 [gateway 1/3] FROM docker.io/library/traefik:v3.6@sha256:31267173a15b4944e797a76ffd9c419707c8d8b32fe5b610f80cd0cfa05f372d
+#12 sha256:de5cbc80675333dc60401fb660b745051dc25e67ae5c407179ae582b54b71aec 369B / 369B 0.3s done
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 4.19MB / 50.49MB 0.9s
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 7.34MB / 50.49MB 1.1s
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 11.53MB / 50.49MB 1.2s
+#12 sha256:43865a9fef033d9d6f86da75b64ef9882d7d8092199d1d7e2f9aba44ce73384b 408.10kB / 408.10kB 1.3s done
+#12 extracting sha256:43865a9fef033d9d6f86da75b64ef9882d7d8092199d1d7e2f9aba44ce73384b
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 18.87MB / 50.49MB 1.5s
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 23.07MB / 50.49MB 1.7s
+#12 extracting sha256:43865a9fef033d9d6f86da75b64ef9882d7d8092199d1d7e2f9aba44ce73384b 0.2s done
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 28.31MB / 50.49MB 2.0s
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 31.46MB / 50.49MB 2.1s
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 35.65MB / 50.49MB 2.3s
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 39.85MB / 50.49MB 2.4s
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 42.99MB / 50.49MB 2.6s
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 47.19MB / 50.49MB 2.7s
+#12 sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 50.49MB / 50.49MB 2.8s done
+#12 extracting sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0
+#12 extracting sha256:58e302bf3a345f32300c9f0eda2f70052a187dc0c0ef624fd3cf83cdf2a079b0 1.8s done
+#12 DONE 4.8s
+
+#15 [frontend build 4/6] RUN npm ci
+#15 ...
+
+#12 [gateway 1/3] FROM docker.io/library/traefik:v3.6@sha256:31267173a15b4944e797a76ffd9c419707c8d8b32fe5b610f80cd0cfa05f372d
+#12 extracting sha256:de5cbc80675333dc60401fb660b745051dc25e67ae5c407179ae582b54b71aec 0.0s done
+#12 DONE 4.9s
+
+#16 [gateway 2/3] COPY traefik.yml /etc/traefik/traefik.yml
+#16 DONE 0.1s
+
+#17 [gateway 3/3] COPY routes.yml /etc/traefik/routes.yml
+#17 DONE 0.1s
+
+#18 [gateway] exporting to image
+#18 exporting layers
+#18 exporting layers 0.2s done
+#18 exporting manifest sha256:01ad3626c2e526106c22453d80f2aabb478faecf1b474cf20c512d31a9505c67 0.0s done
+#18 exporting config sha256:575b2352e6005c2cad6715ec61e8ccd8dcfac4732e90f51b3ae75a297883ef0c 0.0s done
+#18 exporting attestation manifest sha256:40aea81f270a00a0bdcbb023870a37bfd575e17582a242880a472068242a7319 0.0s done
+#18 exporting manifest list sha256:0855a73abe9cf50cee84aaf044dd31fc8f7ca44359731e11d211a4d3c1941c0b 0.0s done
+#18 naming to docker.io/library/secureshop-examen-p2-gateway:latest
+#18 naming to docker.io/library/secureshop-examen-p2-gateway:latest done
+#18 unpacking to docker.io/library/secureshop-examen-p2-gateway:latest 0.1s done
+#18 DONE 0.4s
+
+#15 [frontend build 4/6] RUN npm ci
+#15 ...
+
+#19 [gateway] resolving provenance for metadata file
+#19 DONE 0.0s
+
+#15 [frontend build 4/6] RUN npm ci
+#15 29.85 
+#15 29.85 added 299 packages, and audited 300 packages in 29s
+#15 29.85 
+#15 29.85 109 packages are looking for funding
+#15 29.85   run `npm fund` for details
+#15 30.15 
+#15 30.15 24 vulnerabilities (11 moderate, 11 high, 2 critical)
+#15 30.15 
+#15 30.15 To address issues that do not require attention, run:
+#15 30.15   npm audit fix
+#15 30.15 
+#15 30.15 To address all issues (including breaking changes), run:
+#15 30.15   npm audit fix --force
+#15 30.15 
+#15 30.15 Run `npm audit` for details.
+#15 30.15 npm notice
+#15 30.15 npm notice New major version of npm available! 11.21.3 -> 12.2.3
+#15 30.15 npm notice Changelog: https://github.com/npm/cli/releases/tag/v12.2.3
+#15 30.15 npm notice To update run: npm install -g npm@12.2.3
+#15 30.15 npm notice
+#15 DONE 30.3s
+
+#20 [frontend build 5/6] COPY . .
+#20 DONE 0.2s
+
+#21 [frontend build 6/6] RUN npm run build
+#21 0.345 
+#21 0.345 > sakai-react@10.1.0 build
+#21 0.345 > next build
+#21 0.345 
+#21 0.864 - info Creating an optimized production build...
+#21 4.726 Browserslist: caniuse-lite is outdated. Please run:
+#21 4.726   npx browserslist@latest --update-db
+#21 4.726   Why you should do it regularly: https://github.com/browserslist/browserslist#browsers-data-updating
+#21 15.35 (node:20) [DEP_WEBPACK_MODULE_UPDATE_HASH] DeprecationWarning: Module.updateHash: Use new ChunkGraph API
+#21 15.35 (Use `node --trace-deprecation ...` to show where the warning was created)
+#21 19.65 - info Compiled successfully
+#21 19.65 - info Linting and checking validity of types...
+#21 23.59 The prop value with an expression type of TSNonNullExpression could not be resolved. Please file an issue ( https://github.com/jsx-eslint/jsx-ast-utils/issues/new ) to get this fixed immediately.
+#21 26.32 - info Collecting page data...
+#21 36.41 - info Generating static pages (0/36)
+#21 36.53 - warn 
+#21 36.53 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.54 - warn 
+#21 36.54 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.55 - warn 
+#21 36.55 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.56 - warn 
+#21 36.56 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.57 - warn 
+#21 36.57 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.57 - warn 
+#21 36.57 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.57 - warn 
+#21 36.57 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.59 - warn 
+#21 36.59 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.59 - warn 
+#21 36.59 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.59 - warn 
+#21 36.59 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.61 - warn 
+#21 36.61 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.63 - warn 
+#21 36.63 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.64 - warn 
+#21 36.64 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.64 - warn 
+#21 36.64 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.64 - warn 
+#21 36.64 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.70 - info Generating static pages (9/36)
+#21 36.70 - warn 
+#21 36.70 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.71 - warn 
+#21 36.71 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.82 - info Generating static pages (18/36)
+#21 36.89 - warn 
+#21 36.89 metadata.metadataBase is not set for resolving social open graph or twitter images, fallbacks to "http://localhost:3000". See https://nextjs.org/docs/app/api-reference/functions/generate-metadata#metadatabase
+#21 36.93 - info Generating static pages (27/36)
+#21 37.05 - info Generating static pages (36/36)
+#21 37.38 - info Finalizing page optimization...
+#21 37.38 
+#21 37.42 Route (app)                                Size     First Load JS
+#21 37.42 ┌ ○ /                                      408 B          78.3 kB
+#21 37.42 ├ ○ /auth/access                           3.09 kB         116 kB
+#21 37.42 ├ ○ /auth/error                            3.08 kB         116 kB
+#21 37.42 ├ ○ /auth/login                            4.58 kB         161 kB
+#21 37.42 ├ ○ /auth/register                         3.82 kB         160 kB
+#21 37.42 ├ ○ /blocks                                11.7 kB         131 kB
+#21 37.42 ├ ○ /documentation                         152 B            78 kB
+#21 37.42 ├ ○ /favicon.ico                           0 B                0 B
+#21 37.42 ├ ○ /landing                               8.94 kB         127 kB
+#21 37.42 ├ ○ /pages/crud                            9.15 kB         254 kB
+#21 37.42 ├ ○ /pages/empty                           152 B            78 kB
+#21 37.42 ├ ○ /pages/notfound                        178 B          83.9 kB
+#21 37.42 ├ ○ /pages/timeline                        4.63 kB         117 kB
+#21 37.42 ├ ○ /roles                                 3.85 kB         154 kB
+#21 37.42 ├ λ /roles/[role]                          8.9 kB          261 kB
+#21 37.42 ├ ○ /uikit/button                          1.6 kB          124 kB
+#21 37.42 ├ ○ /uikit/charts                          2.45 kB         105 kB
+#21 37.42 ├ ○ /uikit/file                            4.24 kB         154 kB
+#21 37.42 ├ ○ /uikit/floatlabel                      4.1 kB          188 kB
+#21 37.42 ├ ○ /uikit/formlayout                      4.48 kB         138 kB
+#21 37.42 ├ ○ /uikit/input                           14.2 kB         213 kB
+#21 37.42 ├ ○ /uikit/invalidstate                    4.36 kB         197 kB
+#21 37.42 ├ ○ /uikit/list                            18.5 kB         174 kB
+#21 37.42 ├ ○ /uikit/media                           26.5 kB         143 kB
+#21 37.42 ├ ○ /uikit/menu                            197 B           142 kB
+#21 37.42 ├ ○ /uikit/menu/confirmation               399 B           143 kB
+#21 37.42 ├ ○ /uikit/menu/payment                    401 B           143 kB
+#21 37.42 ├ ○ /uikit/menu/seat                       394 B           143 kB
+#21 37.42 ├ ○ /uikit/message                         6.74 kB         142 kB
+#21 37.42 ├ ○ /uikit/misc                            9.89 kB         132 kB
+#21 37.42 ├ ○ /uikit/overlay                         8.61 kB         239 kB
+#21 37.42 ├ ○ /uikit/panel                           12.5 kB         148 kB
+#21 37.42 ├ ○ /uikit/table                           6.86 kB         248 kB
+#21 37.42 ├ ○ /uikit/tree                            22.2 kB         177 kB
+#21 37.42 └ ○ /utilities/icons                       3.9 kB          117 kB
+#21 37.42 + First Load JS shared by all              77.9 kB
+#21 37.42   ├ chunks/5769-2f1cdb96aff8c9f5.js        25.2 kB
+#21 37.42   ├ chunks/bce60fc1-889e690ce0a538fe.js    50.6 kB
+#21 37.42   ├ chunks/main-app-2d9e77414467d87c.js    218 B
+#21 37.42   └ chunks/webpack-0a06807d990f6bc6.js     1.89 kB
+#21 37.42 
+#21 37.42 Route (pages)                              Size     First Load JS
+#21 37.42 ─ ○ /404                                   182 B          75.8 kB
+#21 37.42 + First Load JS shared by all              75.6 kB
+#21 37.42   ├ chunks/framework-964c2d6016b0d731.js   45 kB
+#21 37.42   ├ chunks/main-c94e95bd08ceadeb.js        28.5 kB
+#21 37.42   ├ chunks/pages/_app-0e3f4a58b0e17b39.js  196 B
+#21 37.42   └ chunks/webpack-0a06807d990f6bc6.js     1.89 kB
+#21 37.42 
+#21 37.42 λ  (Server)  server-side renders at runtime (uses getInitialProps or getServerSideProps)
+#21 37.42 ○  (Static)  automatically rendered as static HTML (uses no initial props)
+#21 37.42 
+#21 DONE 37.5s
+
+#22 [frontend stage-1 3/5] COPY --from=build --chown=node:node /app/.next/standalone ./
+#22 DONE 0.3s
+
+#23 [frontend stage-1 4/5] COPY --from=build --chown=node:node /app/.next/static ./.next/static
+#23 DONE 0.1s
+
+#24 [frontend stage-1 5/5] COPY --from=build --chown=node:node /app/public ./public
+#24 DONE 0.1s
+
+#25 [frontend] exporting to image
+#25 exporting layers
+#25 exporting layers 1.3s done
+#25 exporting manifest sha256:97db02460c520f5a92cf1cdda2534cbd8fe4b369374d148569585b05367049fe 0.0s done
+#25 exporting config sha256:6cc67ede310cb62fc4338b25796d0fb32bb1d696b069b36b10de89c9d11b2af9 0.0s done
+#25 exporting attestation manifest sha256:f0ee8d20a233ec31e4ea890320c5cbfbf998176ed6ff583baeaf1df58c0b574a 0.0s done
+#25 exporting manifest list sha256:302abb3f90bafa66ef8153fbcc341455df0c1f31c7ac707221d340168d7e4eeb 0.0s done
+#25 naming to docker.io/library/secureshop-examen-p2-frontend:latest done
+#25 unpacking to docker.io/library/secureshop-examen-p2-frontend:latest
+#25 unpacking to docker.io/library/secureshop-examen-p2-frontend:latest 0.6s done
+#25 DONE 2.0s
+
+#26 [frontend] resolving provenance for metadata file
+#26 DONE 0.0s
+ Image secureshop-examen-p2-frontend Built 
+ Image secureshop-examen-p2-gateway Built 

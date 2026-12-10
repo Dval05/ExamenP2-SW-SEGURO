@@ -1,0 +1,141 @@
+ Image secureshop-examen-p2-users Building 
+ Image secureshop-examen-p2-gateway Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 2.38kB done
+#1 DONE 0.0s
+
+#2 [gateway internal] load build definition from Dockerfile
+#2 transferring dockerfile: 142B 0.0s done
+#2 DONE 0.0s
+
+#3 [users internal] load build definition from Dockerfile
+#3 transferring dockerfile: 504B 0.0s done
+#3 DONE 0.0s
+
+#4 [users internal] load metadata for docker.io/library/node:24-bookworm-slim
+#4 ...
+
+#5 [auth] library/node:pull token for registry-1.docker.io
+#5 DONE 0.0s
+
+#6 [auth] library/traefik:pull token for registry-1.docker.io
+#6 DONE 0.0s
+
+#7 [gateway internal] load metadata for docker.io/library/traefik:v3.6
+#7 DONE 1.6s
+
+#4 [users internal] load metadata for docker.io/library/node:24-bookworm-slim
+#4 DONE 1.6s
+
+#8 [gateway internal] load .dockerignore
+#8 transferring context: 2B done
+#8 DONE 0.0s
+
+#9 [users internal] load .dockerignore
+#9 transferring context: 98B 0.0s done
+#9 DONE 0.0s
+
+#10 [gateway internal] load build context
+#10 transferring context: 1.08kB 0.0s done
+#10 DONE 0.0s
+
+#11 [gateway 1/3] FROM docker.io/library/traefik:v3.6@sha256:31267173a15b4944e797a76ffd9c419707c8d8b32fe5b610f80cd0cfa05f372d
+#11 resolve docker.io/library/traefik:v3.6@sha256:31267173a15b4944e797a76ffd9c419707c8d8b32fe5b610f80cd0cfa05f372d 0.0s done
+#11 DONE 0.0s
+
+#12 [gateway 2/3] COPY traefik.yml /etc/traefik/traefik.yml
+#12 CACHED
+
+#13 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#13 resolve docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8 0.0s done
+#13 DONE 0.0s
+
+#14 [users internal] load build context
+#14 transferring context: 14.22kB 0.0s done
+#14 DONE 0.1s
+
+#15 [gateway 3/3] COPY routes.yml /etc/traefik/routes.yml
+#15 DONE 0.1s
+
+#16 [users build 4/7] RUN npm ci
+#16 CACHED
+
+#17 [users build 2/7] WORKDIR /app
+#17 CACHED
+
+#18 [users build 3/7] COPY package.json package-lock.json ./
+#18 CACHED
+
+#19 [users build 5/7] COPY nest-cli.json tsconfig.json tsconfig.build.json ./
+#19 CACHED
+
+#20 [gateway] exporting to image
+#20 exporting layers 0.1s done
+#20 ...
+
+#21 [users build 6/7] COPY src ./src
+#21 DONE 0.1s
+
+#20 [gateway] exporting to image
+#20 exporting manifest sha256:fa76130e297c38d93532919a47117b3c5d8d3dce424ece41d3fe9f92a8994c27 0.0s done
+#20 exporting config sha256:914b35966c800fbd9aa534516516f03fff72438c4c9a368742da8241722d9f0f 0.0s done
+#20 exporting attestation manifest sha256:da25ba596db0db8eb33d05637e83bc684c22d18f1a55962e45df226d97902a0a 0.0s done
+#20 exporting manifest list sha256:6143f81602b50e1ed2bba8e7738ec3b162b21297247e0531e9c80e79850c87b6 0.0s done
+#20 naming to docker.io/library/secureshop-examen-p2-gateway:latest
+#20 naming to docker.io/library/secureshop-examen-p2-gateway:latest done
+#20 unpacking to docker.io/library/secureshop-examen-p2-gateway:latest 0.0s done
+#20 DONE 0.3s
+
+#22 [users build 7/7] RUN npm run build && test -f dist/database/seed.js && npm prune --omit=dev
+#22 ...
+
+#23 [gateway] resolving provenance for metadata file
+#23 DONE 0.0s
+
+#22 [users build 7/7] RUN npm run build && test -f dist/database/seed.js && npm prune --omit=dev
+#22 0.685 
+#22 0.685 > user-service@0.0.1 build
+#22 0.685 > nest build
+#22 0.685 
+#22 26.55 
+#22 26.55 removed 236 packages, and audited 213 packages in 20s
+#22 26.55 
+#22 26.55 64 packages are looking for funding
+#22 26.55   run `npm fund` for details
+#22 26.56 
+#22 26.56 4 vulnerabilities (3 high, 1 critical)
+#22 26.56 
+#22 26.56 To address all issues, run:
+#22 26.56   npm audit fix
+#22 26.56 
+#22 26.56 Run `npm audit` for details.
+#22 26.56 npm warn install-scripts 2 packages have install scripts not yet covered by allowScripts:
+#22 26.56 npm warn install-scripts   @scarf/scarf@1.4.0 (postinstall: node ./report.js)
+#22 26.56 npm warn install-scripts   argon2@0.45.1 (install: node-gyp rebuild)
+#22 26.56 npm warn install-scripts
+#22 26.56 npm warn install-scripts Run `npm install-scripts ls` to review, or `npm install-scripts approve <pkg>` to allow.
+#22 DONE 26.6s
+
+#24 [users stage-1 3/5] COPY --from=build /app/package.json ./
+#24 CACHED
+
+#25 [users stage-1 4/5] COPY --from=build /app/node_modules ./node_modules
+#25 CACHED
+
+#26 [users stage-1 5/5] COPY --from=build /app/dist ./dist
+#26 DONE 0.1s
+
+#27 [users] exporting to image
+#27 exporting layers 0.1s done
+#27 exporting manifest sha256:4335ba8039a7fc38cbc8de202a306a6edd6134313daba71f31f6095e31195f01 0.0s done
+#27 exporting config sha256:9a9d0f92ee4b8204e08a3cbaf6ba20fbe03cdd189cf5000a40dfa5cbaad4a7df 0.0s done
+#27 exporting attestation manifest sha256:5f4429c50a2d236890eb168a9c12c1a7904af15e0e619d2f323bed4a9df0c656 0.0s done
+#27 exporting manifest list sha256:f3b43a655d875c1c2c5536f4b428c03a3922340b627dafcd131eac4d24a3d3a1 0.0s done
+#27 naming to docker.io/library/secureshop-examen-p2-users:latest done
+#27 unpacking to docker.io/library/secureshop-examen-p2-users:latest 0.1s done
+#27 DONE 0.3s
+
+#28 [users] resolving provenance for metadata file
+#28 DONE 0.0s
+ Image secureshop-examen-p2-users Built 
+ Image secureshop-examen-p2-gateway Built 

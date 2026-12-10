@@ -1,0 +1,14 @@
+{
+  "markdown_revisados": 19,
+  "stride": {
+    "S": 3,
+    "T": 3,
+    "R": 3,
+    "I": 3,
+    "D": 3,
+    "E": 3
+  },
+  "java_tests": 44,
+  "smoke_passed": 12,
+  "word_sha256": "fec298c6314dddbee3cdc111889625e7b78e45b7d6d738fd777b8f9b3c3ecca9"
+}

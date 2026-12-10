@@ -1,0 +1,183 @@
+[INFO] Scanning for projects...
+[INFO] 
+[INFO] -------------------------< ec.edu.espe:order >--------------------------
+[INFO] Building  0.0.1-SNAPSHOT
+[INFO]   from pom.xml
+[INFO] --------------------------------[ jar ]---------------------------------
+[INFO] 
+[INFO] --- resources:3.3.1:resources (default-resources) @ order ---
+[INFO] Copying 1 resource from src\main\resources to target\classes
+[INFO] Copying 0 resource from src\main\resources to target\classes
+[INFO] 
+[INFO] --- compiler:3.14.1:compile (default-compile) @ order ---
+[INFO] Recompiling the module because of changed source code.
+[INFO] Compiling 23 source files with javac [debug parameters release 21] to target\classes
+[INFO] 
+[INFO] --- resources:3.3.1:testResources (default-testResources) @ order ---
+[INFO] skip non existing resourceDirectory D:\ESPE\36902-DESARROLLO SOFTWARE SEGURO\Pacial2\Conjunta\ExamenP2-SW-SEGURO\order\src\test\resources
+[INFO] 
+[INFO] --- compiler:3.14.1:testCompile (default-testCompile) @ order ---
+[INFO] Recompiling the module because of changed dependency.
+[INFO] Compiling 2 source files with javac [debug parameters release 21] to target\test-classes
+[INFO] 
+[INFO] --- surefire:3.5.4:test (default-test) @ order ---
+[INFO] Using auto detected provider org.apache.maven.surefire.junitplatform.JUnitPlatformProvider
+[INFO] 
+[INFO] -------------------------------------------------------
+[INFO]  T E S T S
+[INFO] -------------------------------------------------------
+[INFO] Running ec.edu.espe.order.OrderApplicationTests
+09:46:22.623 [main] INFO org.springframework.test.context.support.AnnotationConfigContextLoaderUtils -- Could not detect default configuration classes for test class [ec.edu.espe.order.OrderApplicationTests]: OrderApplicationTests does not declare any static, non-private, non-final, nested classes annotated with @Configuration.
+09:46:22.778 [main] INFO org.springframework.boot.test.context.SpringBootTestContextBootstrapper -- Found @SpringBootConfiguration ec.edu.espe.order.OrderApplication for test class ec.edu.espe.order.OrderApplicationTests
+09:46:23.123 [main] INFO org.testcontainers.images.PullPolicy -- Image pull policy will be performed by: DefaultPullPolicy()
+09:46:23.127 [main] INFO org.testcontainers.utility.ImageNameSubstitutor -- Image name substitution will be performed by: DefaultImageNameSubstitutor (composite of 'ConfigurationFileImageNameSubstitutor' and 'PrefixingImageNameSubstitutor')
+
+  .   ____          _            __ _ _
+ /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+ \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+  '  |____| .__|_| |_|_| |_\__, | / / / /
+ =========|_|==============|___/=/_/_/_/
+
+ :: Spring Boot ::                (v3.5.7)
+
+2026-12-10T09:46:23.838-05:00  INFO 29344 --- [order] [           main] org.testcontainers.DockerClientFactory   : Testcontainers version: 1.21.3
+2026-12-10T09:46:24.105-05:00  INFO 29344 --- [order] [           main] o.t.d.DockerClientProviderStrategy       : Loaded org.testcontainers.dockerclient.NpipeSocketClientProviderStrategy from ~/.testcontainers.properties, will try it first
+2026-12-10T09:46:24.423-05:00  INFO 29344 --- [order] [           main] o.t.d.DockerClientProviderStrategy       : Found Docker environment with local Npipe socket (npipe:////./pipe/docker_engine)
+2026-12-10T09:46:24.424-05:00  INFO 29344 --- [order] [           main] org.testcontainers.DockerClientFactory   : Docker host IP address is localhost
+2026-12-10T09:46:24.443-05:00  INFO 29344 --- [order] [           main] org.testcontainers.DockerClientFactory   : Connected to docker: 
+  Server Version: 29.8.1
+  API Version: 1.56
+  Operating System: Docker Desktop
+  Total Memory: 7803 MB
+  Labels: 
+    com.docker.desktop.address=npipe://\\.\pipe\docker_cli
+2026-12-10T09:46:24.730-05:00  INFO 29344 --- [order] [           main] tc.testcontainers/ryuk:0.12.0            : Creating container for image: testcontainers/ryuk:0.12.0
+2026-12-10T09:46:25.141-05:00  INFO 29344 --- [order] [           main] tc.testcontainers/ryuk:0.12.0            : Container testcontainers/ryuk:0.12.0 is starting: 6ff099f5ee9239b2cde23b0172c49bb0b8f2713f0281fc39152ba4828a13f9e0
+2026-12-10T09:46:25.615-05:00  INFO 29344 --- [order] [           main] tc.testcontainers/ryuk:0.12.0            : Container testcontainers/ryuk:0.12.0 started in PT0.8847201S
+2026-12-10T09:46:25.630-05:00  INFO 29344 --- [order] [           main] o.t.utility.RyukResourceReaper           : Ryuk started - will monitor and terminate Testcontainers containers on JVM exit
+2026-12-10T09:46:25.631-05:00  INFO 29344 --- [order] [           main] org.testcontainers.DockerClientFactory   : Checking the system...
+2026-12-10T09:46:25.634-05:00  INFO 29344 --- [order] [           main] org.testcontainers.DockerClientFactory   : ?? Docker server version should be at least 1.6.0
+2026-12-10T09:46:25.639-05:00  INFO 29344 --- [order] [           main] tc.mysql:8.4                             : Creating container for image: mysql:8.4
+2026-12-10T09:46:25.807-05:00  INFO 29344 --- [order] [           main] tc.mysql:8.4                             : Container mysql:8.4 is starting: b608685eb7634528ca51d303ba1b2e86d733000dcec8f437cd8b96ed891fe200
+2026-12-10T09:46:26.173-05:00  INFO 29344 --- [order] [           main] tc.mysql:8.4                             : Waiting for database connection to become available at jdbc:mysql://localhost:61896/order_db using query 'SELECT 1'
+2026-12-10T09:46:36.849-05:00  INFO 29344 --- [order] [           main] tc.mysql:8.4                             : Container mysql:8.4 started in PT11.2102827S
+2026-12-10T09:46:36.850-05:00  INFO 29344 --- [order] [           main] tc.mysql:8.4                             : Container is started (JDBC URL: jdbc:mysql://localhost:61896/order_db)
+2026-12-10T09:46:37.189-05:00  INFO 29344 --- [order] [           main] e.edu.espe.order.OrderApplicationTests   : Starting OrderApplicationTests using Java 21.0.10 with PID 29344 (started by plusm in D:\ESPE\36902-DESARROLLO SOFTWARE SEGURO\Pacial2\Conjunta\ExamenP2-SW-SEGURO\order)
+2026-12-10T09:46:37.190-05:00  INFO 29344 --- [order] [           main] e.edu.espe.order.OrderApplicationTests   : No active profile set, falling back to 1 default profile: "default"
+2026-12-10T09:46:38.098-05:00  INFO 29344 --- [order] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+2026-12-10T09:46:38.170-05:00  INFO 29344 --- [order] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 61 ms. Found 2 JPA repository interfaces.
+2026-12-10T09:46:38.876-05:00  INFO 29344 --- [order] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 0 (http)
+2026-12-10T09:46:38.892-05:00  INFO 29344 --- [order] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+2026-12-10T09:46:38.893-05:00  INFO 29344 --- [order] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+2026-12-10T09:46:38.956-05:00  INFO 29344 --- [order] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+2026-12-10T09:46:38.957-05:00  INFO 29344 --- [order] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1752 ms
+2026-12-10T09:46:39.443-05:00  INFO 29344 --- [order] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+2026-12-10T09:46:39.509-05:00  INFO 29344 --- [order] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+2026-12-10T09:46:39.549-05:00  INFO 29344 --- [order] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+2026-12-10T09:46:39.818-05:00  INFO 29344 --- [order] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+2026-12-10T09:46:39.849-05:00  INFO 29344 --- [order] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+2026-12-10T09:46:39.877-05:00  INFO 29344 --- [order] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@410e043b
+2026-12-10T09:46:39.879-05:00  INFO 29344 --- [order] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+2026-12-10T09:46:39.947-05:00  INFO 29344 --- [order] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+	Database driver: undefined/unknown
+	Database version: 8.4.13
+	Autocommit mode: undefined/unknown
+	Isolation level: undefined/unknown
+	Minimum pool size: undefined/unknown
+	Maximum pool size: undefined/unknown
+2026-12-10T09:46:40.969-05:00  INFO 29344 --- [order] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+2026-12-10T09:46:41.023-05:00  INFO 29344 --- [order] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+2026-12-10T09:46:42.318-05:00  INFO 29344 --- [order] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+2026-12-10T09:46:42.499-05:00  INFO 29344 --- [order] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 37221 (http) with context path '/'
+2026-12-10T09:46:42.514-05:00  INFO 29344 --- [order] [           main] e.edu.espe.order.OrderApplicationTests   : Started OrderApplicationTests in 19.038 seconds (process running for 20.823)
+Mockito is currently self-attaching to enable the inline-mock-maker. This will no longer work in future releases of the JDK. Please add Mockito as an agent to your build as described in Mockito's documentation: https://javadoc.io/doc/org.mockito/mockito-core/latest/org.mockito/org/mockito/Mockito.html#0.3
+WARNING: A Java agent has been loaded dynamically (C:\Users\plusm\.m2\repository\net\bytebuddy\byte-buddy-agent\1.17.8\byte-buddy-agent-1.17.8.jar)
+WARNING: If a serviceability tool is in use, please run with -XX:+EnableDynamicAgentLoading to hide this warning
+WARNING: If a serviceability tool is not in use, please run with -Djdk.instrument.traceUsage for more information
+WARNING: Dynamic loading of agents will be disallowed by default in a future release
+Java HotSpot(TM) 64-Bit Server VM warning: Sharing is only supported for boot loader classes because bootstrap classpath has been appended
+2026-12-10T09:46:43.281-05:00  INFO 29344 --- [order] [o-auto-1-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+2026-12-10T09:46:43.281-05:00  INFO 29344 --- [order] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+2026-12-10T09:46:43.283-05:00  INFO 29344 --- [order] [o-auto-1-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+2026-12-10T09:46:43.517-05:00  INFO 29344 --- [order] [o-auto-1-exec-1] orders.audit                             : event=request correlation=35d72330-e361-47f7-9f27-d898c8aa3f13 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=400
+2026-12-10T09:46:43.890-05:00  INFO 29344 --- [order] [o-auto-1-exec-2] orders.audit                             : event=request correlation=test-create actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=96c61a76-17bc-4cd2-9810-8038884feedc status=201
+2026-12-10T09:46:44.098-05:00  INFO 29344 --- [order] [o-auto-1-exec-3] orders.audit                             : event=request correlation=aae346d7-d07d-4b90-84c0-a100f31ac6dd actor=22222222-2222-4222-8222-222222222222 method=GET resource=orders order=null status=404
+2026-12-10T09:46:44.252-05:00  INFO 29344 --- [order] [o-auto-1-exec-4] orders.audit                             : event=request correlation=70a9e01c-071a-4d34-97fb-336377487440 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=400
+2026-12-10T09:46:44.394-05:00  INFO 29344 --- [order] [o-auto-1-exec-5] orders.audit                             : event=request correlation=702459e5-dd1d-4c13-b11e-e0d3406a3550 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=503
+2026-12-10T09:46:44.550-05:00  INFO 29344 --- [order] [o-auto-1-exec-6] orders.audit                             : event=request correlation=c0d9e9a7-6986-498a-bd60-dd232f52cfbc actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=502
+2026-12-10T09:46:44.687-05:00  INFO 29344 --- [order] [o-auto-1-exec-7] orders.audit                             : event=request correlation=39973f0f-ebe1-47be-8f71-c235600a1969 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=422
+2026-12-10T09:46:44.811-05:00  INFO 29344 --- [order] [o-auto-1-exec-8] orders.audit                             : event=request correlation=ca18d8a6-5330-4da5-9965-be5386aa5600 actor=anonymous method=POST resource=orders order=null status=502
+2026-12-10T09:46:44.903-05:00  INFO 29344 --- [order] [o-auto-1-exec-9] orders.audit                             : event=request correlation=5977901b-bf56-4720-9bf3-1774d4d88fc9 actor=anonymous method=POST resource=orders order=null status=401
+2026-12-10T09:46:45.032-05:00  INFO 29344 --- [order] [-auto-1-exec-10] orders.audit                             : event=request correlation=f7a50dda-c93c-4886-849f-f73543899970 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=400
+2026-12-10T09:46:45.151-05:00  INFO 29344 --- [order] [o-auto-1-exec-1] orders.audit                             : event=request correlation=9753cf4c-207f-4a72-bc12-257be7629512 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=403
+2026-12-10T09:46:45.267-05:00  INFO 29344 --- [order] [o-auto-1-exec-2] orders.audit                             : event=request correlation=d68db49d-4f2c-412a-8828-db45b5d8cd69 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=502
+2026-12-10T09:46:45.428-05:00  INFO 29344 --- [order] [o-auto-1-exec-3] orders.audit                             : event=request correlation=d1c4582c-c44a-40f8-a262-41238fc46253 actor=11111111-1111-4111-8111-111111111111 method=GET resource=orders order=null status=400
+2026-12-10T09:46:45.555-05:00  INFO 29344 --- [order] [o-auto-1-exec-1] orders.audit                             : event=request correlation=725c404e-7762-4143-a3bd-dcad19dc7744 actor=11111111-1111-4111-8111-111111111111 method=GET resource=orders order=null status=400
+2026-12-10T09:46:45.701-05:00  INFO 29344 --- [order] [o-auto-1-exec-2] orders.audit                             : event=request correlation=cdbc32c8-657b-4097-ad60-a247b434e390 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=400
+2026-12-10T09:46:45.841-05:00  INFO 29344 --- [order] [o-auto-1-exec-8] orders.audit                             : event=request correlation=993e136d-8023-44a4-88f9-39025775851d actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=413
+2026-12-10T09:46:45.974-05:00  INFO 29344 --- [order] [o-auto-1-exec-6] orders.audit                             : event=request correlation=4e34d503-2c5c-4eae-b011-82f89215aebd actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=400
+2026-12-10T09:46:46.122-05:00  INFO 29344 --- [order] [o-auto-1-exec-4] orders.audit                             : event=request correlation=4695c423-2e1c-493a-a90f-ab528d783b0d actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=403
+2026-12-10T09:46:46.266-05:00  INFO 29344 --- [order] [o-auto-1-exec-9] orders.audit                             : event=request correlation=44c4dd5b-2e6a-426f-90e8-c499638ae04c actor=anonymous method=POST resource=orders order=null status=401
+2026-12-10T09:46:46.401-05:00  INFO 29344 --- [order] [o-auto-1-exec-5] orders.audit                             : event=request correlation=3bed1692-9acc-4633-a677-be842884825d actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=400
+2026-12-10T09:46:46.535-05:00  INFO 29344 --- [order] [-auto-1-exec-10] orders.audit                             : event=request correlation=f0af34f7-ff8c-4999-95f3-4688028bb125 actor=anonymous method=POST resource=orders order=null status=401
+2026-12-10T09:46:46.795-05:00  INFO 29344 --- [order] [o-auto-1-exec-7] orders.audit                             : event=request correlation=corr-123 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=d0fca5e9-cba9-4c80-a5c4-7d8c9545013b status=201
+2026-12-10T09:46:47.930-05:00  INFO 29344 --- [order] [o-auto-1-exec-3] orders.audit                             : event=request correlation=9a7a60f6-6049-4be3-afc7-2714fc2aca5b actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=400
+2026-12-10T09:46:48.096-05:00  INFO 29344 --- [order] [o-auto-1-exec-1] orders.audit                             : event=request correlation=46cc418b-d23b-4b82-8fa0-aa612cfe7762 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=502
+2026-12-10T09:46:48.226-05:00  INFO 29344 --- [order] [o-auto-1-exec-2] orders.audit                             : event=request correlation=test-create actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=a1338ddd-a19d-4ad8-9011-4f19917ed4d8 status=201
+2026-12-10T09:46:48.326-05:00  INFO 29344 --- [order] [o-auto-1-exec-8] orders.audit                             : event=request correlation=02215075-668b-4a41-b036-43081c428c3e actor=11111111-1111-4111-8111-111111111111 method=GET resource=orders order=a1338ddd-a19d-4ad8-9011-4f19917ed4d8 status=200
+2026-12-10T09:46:48.353-05:00  INFO 29344 --- [order] [o-auto-1-exec-6] orders.audit                             : event=request correlation=474c69cb-2b29-4062-9ac0-9d9110406dd0 actor=11111111-1111-4111-8111-111111111111 method=GET resource=orders order=a1338ddd-a19d-4ad8-9011-4f19917ed4d8 status=200
+2026-12-10T09:46:48.463-05:00  INFO 29344 --- [order] [o-auto-1-exec-4] orders.audit                             : event=request correlation=59b25d94-b775-4cc9-a9a2-166211564200 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=403
+2026-12-10T09:46:48.604-05:00  INFO 29344 --- [order] [o-auto-1-exec-8] orders.audit                             : event=request correlation=4bbcbe8b-e5c7-4f89-ad49-fa2986ebf245 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=400
+2026-12-10T09:46:48.713-05:00  INFO 29344 --- [order] [o-auto-1-exec-6] orders.audit                             : event=request correlation=test-create actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=654dcf2a-9e48-4291-848b-8d8c9cfde664 status=201
+2026-12-10T09:46:48.734-05:00  INFO 29344 --- [order] [o-auto-1-exec-4] orders.audit                             : event=request correlation=969dd992-7b26-488f-85ec-66d00d72c506 actor=11111111-1111-4111-8111-111111111111 method=GET resource=orders order=654dcf2a-9e48-4291-848b-8d8c9cfde664 status=200
+2026-12-10T09:46:48.770-05:00  WARN 29344 --- [order] [o-auto-1-exec-5] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+
+2026-12-10T09:46:48.788-05:00  INFO 29344 --- [order] [o-auto-1-exec-5] orders.audit                             : event=request correlation=8bab9f7a-de12-40d5-b304-8411222bf730 actor=11111111-1111-4111-8111-111111111111 method=GET resource=orders order=null status=200
+2026-12-10T09:46:48.893-05:00  INFO 29344 --- [order] [-auto-1-exec-10] orders.audit                             : event=request correlation=45f4129b-6097-41b4-8a4f-0268384d1a30 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=400
+2026-12-10T09:46:49.040-05:00  INFO 29344 --- [order] [o-auto-1-exec-2] orders.audit                             : event=request correlation=7b25c64a-c2de-4cfc-9281-23b22f6c2e6c actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=502
+2026-12-10T09:46:49.199-05:00  INFO 29344 --- [order] [o-auto-1-exec-9] orders.audit                             : event=request correlation=8c2bb660-93e7-47fc-9f92-bf1c03c2f1e9 actor=anonymous method=POST resource=orders order=null status=401
+2026-12-10T09:46:49.343-05:00  INFO 29344 --- [order] [o-auto-1-exec-7] orders.audit                             : event=request correlation=9b73e913-7599-492c-bfff-90f5ffa1b639 actor=anonymous method=POST resource=orders order=null status=503
+2026-12-10T09:46:51.515-05:00  INFO 29344 --- [order] [o-auto-1-exec-3] orders.audit                             : event=request correlation=0311efc2-3570-4cb6-b9bd-3239ce787601 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=503
+2026-12-10T09:46:51.640-05:00  INFO 29344 --- [order] [o-auto-1-exec-1] orders.audit                             : event=request correlation=test-create actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=f9ee4932-bb3f-4ddc-9d13-bdbc61dc3828 status=201
+2026-12-10T09:46:52.138-05:00  INFO 29344 --- [order] [o-auto-1-exec-8] orders.audit                             : event=request correlation=test-create actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=c064e4f0-2c62-47fb-b818-c2e7b167b655 status=201
+2026-12-10T09:46:52.159-05:00  INFO 29344 --- [order] [o-auto-1-exec-6] orders.audit                             : event=request correlation=4cff6b6d-b53b-47e1-ac57-7bcc7a626746 actor=22222222-2222-4222-8222-222222222222 method=GET resource=orders order=null status=200
+2026-12-10T09:46:52.275-05:00  INFO 29344 --- [order] [o-auto-1-exec-4] orders.audit                             : event=request correlation=ef3724ea-ad00-4401-b509-2ba89b35e6fb actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=400
+2026-12-10T09:46:52.461-05:00  INFO 29344 --- [order] [o-auto-1-exec-5] orders.audit                             : event=request correlation=b90c3808-41eb-4ae0-b6cf-50221930516e actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=422
+2026-12-10T09:46:52.648-05:00  INFO 29344 --- [order] [-auto-1-exec-10] orders.audit                             : event=request correlation=3c3315e2-5af0-4302-845e-0c79f1c98f9d actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=500
+2026-12-10T09:46:52.868-05:00  INFO 29344 --- [order] [o-auto-1-exec-2] orders.audit                             : event=request correlation=f3d2fce8-3482-4fd7-9289-3f6cd49c1205 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=409
+2026-12-10T09:46:52.994-05:00  INFO 29344 --- [order] [o-auto-1-exec-4] orders.audit                             : event=request correlation=test-create actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=7a6be359-00d9-4a55-a0bd-4453254b75fe status=201
+2026-12-10T09:46:53.017-05:00  INFO 29344 --- [order] [o-auto-1-exec-5] orders.audit                             : event=request correlation=500fc257-e08d-4a0e-8c2f-cfd8c7b090fc actor=11111111-1111-4111-8111-111111111111 method=GET resource=orders order=7a6be359-00d9-4a55-a0bd-4453254b75fe status=200
+2026-12-10T09:46:53.109-05:00  INFO 29344 --- [order] [-auto-1-exec-10] orders.audit                             : event=request correlation=cdd6bf78-7ede-4662-977d-e8cc140bc7c8 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=400
+2026-12-10T09:46:53.251-05:00  INFO 29344 --- [order] [o-auto-1-exec-2] orders.audit                             : event=request correlation=e9920c10-cb4d-4d41-8f0b-a1532a19b631 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=502
+2026-12-10T09:46:53.367-05:00  INFO 29344 --- [order] [o-auto-1-exec-9] orders.audit                             : event=request correlation=test-create actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=5d007f5c-2800-4c23-bf4d-6e099e425f88 status=201
+2026-12-10T09:46:53.415-05:00  INFO 29344 --- [order] [o-auto-1-exec-6] orders.audit                             : event=request correlation=9c58afea-d0d3-4b4c-8bc3-2106c12774c2 actor=11111111-1111-4111-8111-111111111111 method=DELETE resource=orders order=null status=405
+2026-12-10T09:46:53.559-05:00  INFO 29344 --- [order] [o-auto-1-exec-7] orders.audit                             : event=request correlation=b9bb82e8-82b7-46ba-8530-38ac75b2daf2 actor=11111111-1111-4111-8111-111111111111 method=POST resource=orders order=null status=400
+[INFO] Tests run: 42, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 31.76 s -- in ec.edu.espe.order.OrderApplicationTests
+[INFO] Running ec.edu.espe.order.OrderSecurityFilterTests
+2026-12-10T09:46:54.607-05:00  INFO 29344 --- [order] [           main] orders.audit                             : event=request correlation=corr-rejection actor=anonymous method=POST resource=orders order=null status=401
+2026-12-10T09:46:54.818-05:00  INFO 29344 --- [order] [           main] orders.audit                             : event=request correlation=flood-test actor=07380281-5ae5-4057-82ab-d59575c69078 method=GET resource=orders order=null status=200
+2026-12-10T09:46:54.819-05:00  INFO 29344 --- [order] [           main] orders.audit                             : event=request correlation=flood-test actor=07380281-5ae5-4057-82ab-d59575c69078 method=GET resource=orders order=null status=200
+2026-12-10T09:46:54.820-05:00  INFO 29344 --- [order] [           main] orders.audit                             : event=request correlation=flood-test actor=anonymous method=GET resource=orders order=null status=429
+[INFO] Tests run: 2, Failures: 0, Errors: 0, Skipped: 0, Time elapsed: 0.673 s -- in ec.edu.espe.order.OrderSecurityFilterTests
+[INFO] 
+[INFO] Results:
+[INFO] 
+[INFO] Tests run: 44, Failures: 0, Errors: 0, Skipped: 0
+[INFO] 
+[INFO] 
+[INFO] --- jar:3.4.2:jar (default-jar) @ order ---
+[INFO] Building jar: D:\ESPE\36902-DESARROLLO SOFTWARE SEGURO\Pacial2\Conjunta\ExamenP2-SW-SEGURO\order\target\order-0.0.1-SNAPSHOT.jar
+[INFO] 
+[INFO] --- spring-boot:3.5.7:repackage (repackage) @ order ---
+[INFO] Replacing main artifact D:\ESPE\36902-DESARROLLO SOFTWARE SEGURO\Pacial2\Conjunta\ExamenP2-SW-SEGURO\order\target\order-0.0.1-SNAPSHOT.jar with repackaged archive, adding nested dependencies in BOOT-INF/.
+[INFO] The original artifact has been renamed to D:\ESPE\36902-DESARROLLO SOFTWARE SEGURO\Pacial2\Conjunta\ExamenP2-SW-SEGURO\order\target\order-0.0.1-SNAPSHOT.jar.original
+[INFO] ------------------------------------------------------------------------
+[INFO] BUILD SUCCESS
+[INFO] ------------------------------------------------------------------------
+[INFO] Total time:  52.827 s
+[INFO] Finished at: 2026-12-10T09:46:59-05:00
+[INFO] ------------------------------------------------------------------------

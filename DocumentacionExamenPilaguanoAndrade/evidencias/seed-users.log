@@ -1,0 +1,57 @@
+[32m[Nest] 158  - [39m12/10/2026, 2:35:01 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +14ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mThrottlerModule dependencies initialized[39m[38;5;3m +16ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:01 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +113ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMenusModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mModulosModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUserRolesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRolesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m========================================[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mIniciando siembra de base de datos...[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m========================================[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRegistrando roles...[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol disponible: ADMIN[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol disponible: CLIENTE[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol disponible: OPERADOR[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mMódulo Administración y menús disponibles para ADMIN[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRegistrando usuarios...[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mCreando usuario: jperez[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mUsuario disponible: jperez[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol ADMIN asignado a jperez[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mCreando usuario: mgomez[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mUsuario disponible: mgomez[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol CLIENTE asignado a mgomez[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mCreando usuario: cvega[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mUsuario disponible: cvega[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol CLIENTE asignado a cvega[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol OPERADOR asignado a cvega[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mCreando usuario: amendoza[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mUsuario disponible: amendoza[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol OPERADOR asignado a amendoza[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mCreando usuario: lcastro[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mUsuario disponible: lcastro[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol CLIENTE asignado a lcastro[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m========================================[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mSIEMBRA COMPLETADA CORRECTAMENTE[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m========================================[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mUsuarios activos en BD: 5[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRoles activos en BD: 3[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mAsignaciones usuario-rol: 6[39m
+[32m[Nest] 158  - [39m12/10/2026, 2:35:02 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m========================================[39m

@@ -1,0 +1,60 @@
+orders-1  | 
+orders-1  |   .   ____          _            __ _ _
+orders-1  |  /\\ / ___'_ __ _ _(_)_ __  __ _ \ \ \ \
+orders-1  | ( ( )\___ | '_ | '_| | '_ \/ _` | \ \ \ \
+orders-1  |  \\/  ___)| |_)| | | | | || (_| |  ) ) ) )
+orders-1  |   '  |____| .__|_| |_|_| |_\__, | / / / /
+orders-1  |  =========|_|==============|___/=/_/_/_/
+orders-1  | 
+orders-1  |  :: Spring Boot ::                (v3.5.7)
+orders-1  | 
+orders-1  | 2026-12-10T14:43:20.336Z  INFO 1 --- [order] [           main] ec.edu.espe.order.OrderApplication       : Starting OrderApplication v0.0.1-SNAPSHOT using Java 21.0.13.1 with PID 1 (/app/order.jar started by app in /app)
+orders-1  | 2026-12-10T14:43:20.340Z  INFO 1 --- [order] [           main] ec.edu.espe.order.OrderApplication       : No active profile set, falling back to 1 default profile: "default"
+orders-1  | 2026-12-10T14:43:21.478Z  INFO 1 --- [order] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Bootstrapping Spring Data JPA repositories in DEFAULT mode.
+orders-1  | 2026-12-10T14:43:21.538Z  INFO 1 --- [order] [           main] .s.d.r.c.RepositoryConfigurationDelegate : Finished Spring Data repository scanning in 49 ms. Found 2 JPA repository interfaces.
+orders-1  | 2026-12-10T14:43:21.987Z  INFO 1 --- [order] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat initialized with port 8080 (http)
+orders-1  | 2026-12-10T14:43:22.001Z  INFO 1 --- [order] [           main] o.apache.catalina.core.StandardService   : Starting service [Tomcat]
+orders-1  | 2026-12-10T14:43:22.001Z  INFO 1 --- [order] [           main] o.apache.catalina.core.StandardEngine    : Starting Servlet engine: [Apache Tomcat/10.1.48]
+orders-1  | 2026-12-10T14:43:22.028Z  INFO 1 --- [order] [           main] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring embedded WebApplicationContext
+orders-1  | 2026-12-10T14:43:22.030Z  INFO 1 --- [order] [           main] w.s.c.ServletWebServerApplicationContext : Root WebApplicationContext: initialization completed in 1621 ms
+orders-1  | 2026-12-10T14:43:22.421Z  INFO 1 --- [order] [           main] o.hibernate.jpa.internal.util.LogHelper  : HHH000204: Processing PersistenceUnitInfo [name: default]
+orders-1  | 2026-12-10T14:43:22.472Z  INFO 1 --- [order] [           main] org.hibernate.Version                    : HHH000412: Hibernate ORM core version 6.6.33.Final
+orders-1  | 2026-12-10T14:43:22.503Z  INFO 1 --- [order] [           main] o.h.c.internal.RegionFactoryInitiator    : HHH000026: Second-level cache disabled
+orders-1  | 2026-12-10T14:43:22.826Z  INFO 1 --- [order] [           main] o.s.o.j.p.SpringPersistenceUnitInfo      : No LoadTimeWeaver setup: ignoring JPA class transformer
+orders-1  | 2026-12-10T14:43:22.870Z  INFO 1 --- [order] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Starting...
+orders-1  | 2026-12-10T14:43:23.300Z  INFO 1 --- [order] [           main] com.zaxxer.hikari.pool.HikariPool        : HikariPool-1 - Added connection com.mysql.cj.jdbc.ConnectionImpl@6802d023
+orders-1  | 2026-12-10T14:43:23.301Z  INFO 1 --- [order] [           main] com.zaxxer.hikari.HikariDataSource       : HikariPool-1 - Start completed.
+orders-1  | 2026-12-10T14:43:23.401Z  INFO 1 --- [order] [           main] org.hibernate.orm.connections.pooling    : HHH10001005: Database info:
+orders-1  | 	Database JDBC URL [Connecting through datasource 'HikariDataSource (HikariPool-1)']
+orders-1  | 	Database driver: undefined/unknown
+orders-1  | 	Database version: 8.4.13
+orders-1  | 	Autocommit mode: undefined/unknown
+orders-1  | 	Isolation level: undefined/unknown
+orders-1  | 	Minimum pool size: undefined/unknown
+orders-1  | 	Maximum pool size: undefined/unknown
+orders-1  | 2026-12-10T14:43:24.719Z  INFO 1 --- [order] [           main] o.h.e.t.j.p.i.JtaPlatformInitiator       : HHH000489: No JTA platform available (set 'hibernate.transaction.jta.platform' to enable JTA platform integration)
+orders-1  | 2026-12-10T14:43:24.812Z  INFO 1 --- [order] [           main] j.LocalContainerEntityManagerFactoryBean : Initialized JPA EntityManagerFactory for persistence unit 'default'
+orders-1  | 2026-12-10T14:43:25.925Z  INFO 1 --- [order] [           main] o.s.b.a.e.web.EndpointLinksResolver      : Exposing 1 endpoint beneath base path '/actuator'
+orders-1  | 2026-12-10T14:43:26.013Z  INFO 1 --- [order] [           main] o.s.b.w.embedded.tomcat.TomcatWebServer  : Tomcat started on port 8080 (http) with context path '/'
+orders-1  | 2026-12-10T14:43:26.027Z  INFO 1 --- [order] [           main] ec.edu.espe.order.OrderApplication       : Started OrderApplication in 6.521 seconds (process running for 7.553)
+orders-1  | 2026-12-10T14:43:28.651Z  INFO 1 --- [order] [nio-8080-exec-1] o.a.c.c.C.[Tomcat].[localhost].[/]       : Initializing Spring DispatcherServlet 'dispatcherServlet'
+orders-1  | 2026-12-10T14:43:28.651Z  INFO 1 --- [order] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Initializing Servlet 'dispatcherServlet'
+orders-1  | 2026-12-10T14:43:28.653Z  INFO 1 --- [order] [nio-8080-exec-1] o.s.web.servlet.DispatcherServlet        : Completed initialization in 2 ms
+orders-1  | 2026-12-10T14:43:52.135Z  WARN 1 --- [order] [nio-8080-exec-4] ration$PageModule$WarningLoggingModifier : Serializing PageImpl instances as-is is not supported, meaning that there is no guarantee about the stability of the resulting JSON structure!
+orders-1  | 	For a stable JSON structure, please use Spring Data's PagedModel (globally via @EnableSpringDataWebSupport(pageSerializationMode = VIA_DTO))
+orders-1  | 	or Spring HATEOAS and Spring Data's PagedResourcesAssembler as documented in https://docs.spring.io/spring-data/commons/reference/repositories/core-extensions.html#core.web.pageables.
+orders-1  | 
+orders-1  | 2026-12-10T14:43:52.156Z  INFO 1 --- [order] [nio-8080-exec-4] orders.audit                             : event=request correlation=seed-orders actor=cdd9424a-8635-47c3-83f3-df7998f9b310 method=GET resource=orders order=null status=200
+orders-1  | 2026-12-10T14:43:54.444Z  INFO 1 --- [order] [nio-8080-exec-5] orders.audit                             : event=request correlation=seed-orders actor=cdd9424a-8635-47c3-83f3-df7998f9b310 method=POST resource=orders order=fbb95437-0034-4ab8-9358-9f55727544ee status=201
+orders-1  | 2026-12-10T14:44:05.735Z  INFO 1 --- [order] [nio-8080-exec-9] orders.audit                             : event=request correlation=smoke-e2e actor=cdd9424a-8635-47c3-83f3-df7998f9b310 method=POST resource=orders order=f8dd6de9-d0de-4bf4-8aa6-8e26355a6234 status=201
+orders-1  | 2026-12-10T14:44:08.333Z  INFO 1 --- [order] [nio-8080-exec-7] orders.audit                             : event=request correlation=smoke-e2e actor=cdd9424a-8635-47c3-83f3-df7998f9b310 method=GET resource=orders order=f8dd6de9-d0de-4bf4-8aa6-8e26355a6234 status=200
+orders-1  | 2026-12-10T14:44:10.921Z  INFO 1 --- [order] [io-8080-exec-10] orders.audit                             : event=request correlation=smoke-e2e actor=b42874e9-be8a-48e5-a47f-a4a1d20556de method=GET resource=orders order=null status=404
+orders-1  | 2026-12-10T14:44:13.523Z  INFO 1 --- [order] [nio-8080-exec-1] orders.audit                             : event=request correlation=smoke-e2e actor=f3035496-39c3-4dd2-89e9-23f519e405a5 method=GET resource=orders order=f8dd6de9-d0de-4bf4-8aa6-8e26355a6234 status=200
+orders-1  | 2026-12-10T14:44:16.082Z  INFO 1 --- [order] [nio-8080-exec-3] orders.audit                             : event=request correlation=smoke-e2e actor=anonymous method=POST resource=orders order=null status=401
+orders-1  | 2026-12-10T14:44:18.609Z  INFO 1 --- [order] [nio-8080-exec-4] orders.audit                             : event=request correlation=smoke-e2e actor=anonymous method=POST resource=orders order=null status=401
+orders-1  | 2026-12-10T14:44:21.108Z  INFO 1 --- [order] [nio-8080-exec-5] orders.audit                             : event=request correlation=smoke-e2e actor=f3035496-39c3-4dd2-89e9-23f519e405a5 method=POST resource=orders order=null status=403
+orders-1  | 2026-12-10T14:44:23.689Z  INFO 1 --- [order] [nio-8080-exec-6] orders.audit                             : event=request correlation=smoke-e2e actor=cdd9424a-8635-47c3-83f3-df7998f9b310 method=POST resource=orders order=null status=400
+orders-1  | 2026-12-10T14:44:26.186Z  INFO 1 --- [order] [nio-8080-exec-8] orders.audit                             : event=request correlation=smoke-e2e actor=cdd9424a-8635-47c3-83f3-df7998f9b310 method=POST resource=orders order=null status=400
+orders-1  | 2026-12-10T14:44:28.821Z  INFO 1 --- [order] [nio-8080-exec-9] orders.audit                             : event=request correlation=smoke-e2e actor=cdd9424a-8635-47c3-83f3-df7998f9b310 method=POST resource=orders order=null status=422
+orders-1  | 2026-12-10T14:44:31.360Z  INFO 1 --- [order] [nio-8080-exec-1] orders.audit                             : event=request correlation=smoke-e2e actor=b42874e9-be8a-48e5-a47f-a4a1d20556de method=GET resource=orders order=null status=200
+orders-1  | 2026-12-10T14:44:35.974Z  INFO 1 --- [order] [nio-8080-exec-2] orders.audit                             : event=request correlation=smoke-e2e actor=anonymous method=GET resource=orders order=null status=401

@@ -1,0 +1,13 @@
+
+> user-service@0.0.1 test
+> vitest run src/auth/auth.controller.spec.ts
+
+
+ RUN  v4.1.12 D:/ESPE/36902-DESARROLLO SOFTWARE SEGURO/Pacial2/Conjunta/ExamenP2-SW-SEGURO/ms-users-nestjs
+
+
+ Test Files  1 passed (1)
+      Tests  3 passed (3)
+   Start at  10:00:13
+   Duration  3.51s (transform 244ms, setup 0ms, import 3.19s, tests 16ms, environment 0ms)
+

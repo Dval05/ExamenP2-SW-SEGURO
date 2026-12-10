@@ -1,0 +1,533 @@
+Isolated empty project: secureshop-repro-20261210094256
+ Image secureshop-repro-20261210094256-gateway Building 
+ Image secureshop-repro-20261210094256-products Building 
+ Image secureshop-repro-20261210094256-orders Building 
+ Image secureshop-repro-20261210094256-users Building 
+ Image secureshop-repro-20261210094256-frontend Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 3.19kB done
+#1 DONE 0.0s
+
+#2 [gateway internal] load build definition from Dockerfile
+#2 transferring dockerfile: 142B done
+#2 DONE 0.0s
+
+#3 [products internal] load build definition from Dockerfile
+#3 transferring dockerfile: 347B 0.0s done
+#3 DONE 0.0s
+
+#4 [users internal] load build definition from Dockerfile
+#4 transferring dockerfile: 504B done
+#4 DONE 0.0s
+
+#5 [frontend internal] load build definition from Dockerfile
+#5 transferring dockerfile: 688B done
+#5 DONE 0.1s
+
+#6 [orders internal] load build definition from Dockerfile
+#6 transferring dockerfile: 520B done
+#6 DONE 0.1s
+
+#7 [auth] library/traefik:pull token for registry-1.docker.io
+#7 DONE 0.0s
+
+#8 [auth] library/node:pull token for registry-1.docker.io
+#8 DONE 0.0s
+
+#9 [frontend internal] load metadata for docker.io/library/node:24-bookworm-slim
+#9 ...
+
+#10 [auth] library/python:pull token for registry-1.docker.io
+#10 DONE 0.0s
+
+#11 [orders internal] load metadata for docker.io/library/maven:3.9-eclipse-temurin-21
+#11 DONE 0.9s
+
+#12 [gateway internal] load metadata for docker.io/library/traefik:v3.6
+#12 DONE 1.2s
+
+#13 [orders internal] load metadata for docker.io/library/eclipse-temurin:21-jre
+#13 DONE 1.2s
+
+#9 [frontend internal] load metadata for docker.io/library/node:24-bookworm-slim
+#9 DONE 1.2s
+
+#14 [gateway internal] load .dockerignore
+#14 transferring context: 2B done
+#14 DONE 0.0s
+
+#15 [frontend internal] load .dockerignore
+#15 transferring context: 101B 0.0s done
+#15 DONE 0.0s
+
+#16 [users internal] load .dockerignore
+#16 transferring context: 98B 0.0s done
+#16 DONE 0.0s
+
+#17 [frontend internal] load build context
+#17 DONE 0.0s
+
+#18 [gateway internal] load build context
+#18 transferring context: 63B done
+#18 DONE 0.0s
+
+#19 [gateway 1/3] FROM docker.io/library/traefik:v3.6@sha256:31267173a15b4944e797a76ffd9c419707c8d8b32fe5b610f80cd0cfa05f372d
+#19 resolve docker.io/library/traefik:v3.6@sha256:31267173a15b4944e797a76ffd9c419707c8d8b32fe5b610f80cd0cfa05f372d 0.0s done
+#19 DONE 0.0s
+
+#20 [orders internal] load .dockerignore
+#20 transferring context: 75B done
+#20 DONE 0.0s
+
+#21 [users internal] load build context
+#21 DONE 0.0s
+
+#22 [gateway 2/3] COPY traefik.yml /etc/traefik/traefik.yml
+#22 CACHED
+
+#23 [gateway 3/3] COPY routes.yml /etc/traefik/routes.yml
+#23 CACHED
+
+#24 [orders internal] load build context
+#24 DONE 0.0s
+
+#25 [gateway] exporting to image
+#25 exporting layers
+#25 ...
+
+#26 [frontend build 1/6] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#26 resolve docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8 0.0s done
+#26 DONE 0.0s
+
+#21 [users internal] load build context
+#21 transferring context: 5.59kB 0.0s done
+#21 DONE 0.1s
+
+#27 [users build 5/7] COPY nest-cli.json tsconfig.json tsconfig.build.json ./
+#27 CACHED
+
+#28 [users build 3/7] COPY package.json package-lock.json ./
+#28 CACHED
+
+#29 [users build 6/7] COPY src ./src
+#29 CACHED
+
+#30 [users build 7/7] RUN npm run build && test -f dist/database/seed.js && npm prune --omit=dev
+#30 CACHED
+
+#31 [users stage-1 3/5] COPY --from=build /app/package.json ./
+#31 CACHED
+
+#32 [users build 2/6] WORKDIR /app
+#32 CACHED
+
+#33 [users stage-1 4/5] COPY --from=build /app/node_modules ./node_modules
+#33 CACHED
+
+#34 [users build 4/7] RUN npm ci
+#34 CACHED
+
+#25 [gateway] exporting to image
+#25 exporting layers done
+#25 exporting manifest sha256:8db02cb49f4a61fd0a9418f3c179936af49f389bef8ed312e08f8f9591a7a21b 0.0s done
+#25 exporting config sha256:92fbde5c07ca0442314ec4e689c5eef8e750c287acefaa3e1308562610149d57 0.0s done
+#25 ...
+
+#35 [users stage-1 5/5] COPY --from=build /app/dist ./dist
+#35 CACHED
+
+#36 [orders build 1/5] FROM docker.io/library/maven:3.9-eclipse-temurin-21@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320
+#36 resolve docker.io/library/maven:3.9-eclipse-temurin-21@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320 0.1s done
+#36 DONE 0.1s
+
+#37 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#37 resolve docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b 0.1s done
+#37 DONE 0.1s
+
+#24 [orders internal] load build context
+#24 transferring context: 3.14kB 0.0s done
+#24 DONE 0.0s
+
+#38 [orders stage-1 2/4] WORKDIR /app
+#38 CACHED
+
+#39 [orders build 5/5] RUN mvn -B -DskipTests package
+#39 CACHED
+
+#40 [orders build 3/5] COPY pom.xml ./
+#40 CACHED
+
+#41 [orders stage-1 3/4] RUN apt-get update     && apt-get install -y --no-install-recommends curl     && rm -rf /var/lib/apt/lists/*     && useradd --system --no-create-home app
+#41 CACHED
+
+#42 [orders build 4/5] COPY src ./src
+#42 CACHED
+
+#43 [orders build 2/5] WORKDIR /app
+#43 CACHED
+
+#44 [orders stage-1 4/4] COPY --from=build /app/target/order-0.0.1-SNAPSHOT.jar /app/order.jar
+#44 CACHED
+
+#17 [frontend internal] load build context
+#17 transferring context: 32.78kB 0.2s done
+#17 DONE 0.2s
+
+#45 [frontend stage-1 4/5] COPY --from=build --chown=node:node /app/.next/static ./.next/static
+#45 CACHED
+
+#32 [frontend build 2/6] WORKDIR /app
+#32 CACHED
+
+#46 [frontend build 6/6] RUN npm run build
+#46 CACHED
+
+#47 [frontend stage-1 3/5] COPY --from=build --chown=node:node /app/.next/standalone ./
+#47 CACHED
+
+#48 [frontend build 5/6] COPY . .
+#48 CACHED
+
+#49 [frontend build 3/6] COPY package.json package-lock.json ./
+#49 CACHED
+
+#50 [frontend build 4/6] RUN npm ci
+#50 CACHED
+
+#51 [frontend stage-1 5/5] COPY --from=build --chown=node:node /app/public ./public
+#51 CACHED
+
+#25 [gateway] exporting to image
+#25 exporting attestation manifest sha256:f01b3a1822ff94be680f8cc038bdb90284d36db6beabd705857809c836798edd 0.1s done
+#25 exporting manifest list sha256:bd326012a331c85b53da14516f30a4feda6e7094dc15f34f5a65d5a86effb58a 0.0s done
+#25 naming to docker.io/library/secureshop-repro-20261210094256-gateway:latest
+#25 ...
+
+#52 [products internal] load metadata for docker.io/library/python:3.12-slim
+#52 DONE 1.5s
+
+#53 [products internal] load .dockerignore
+#53 transferring context: 108B done
+#53 DONE 0.0s
+
+#54 [products internal] load build context
+#54 DONE 0.0s
+
+#25 [gateway] exporting to image
+#25 naming to docker.io/library/secureshop-repro-20261210094256-gateway:latest 0.0s done
+#25 unpacking to docker.io/library/secureshop-repro-20261210094256-gateway:latest 0.1s done
+#25 DONE 0.4s
+
+#55 [orders] exporting to image
+#55 exporting layers done
+#55 exporting manifest sha256:203b372e43a0b6a6882c3d80d0fc40db70f01ab29c85c4a272a6e4a25684ef45 0.0s done
+#55 exporting config sha256:ed5a9e7f2caa610445eca88815e65968eaab45fa56773c41d9328fe58fd077f6 0.1s done
+#55 exporting attestation manifest sha256:bad8996d94e594e45e58eb3bfe567ef4f11686483dd26b7116c65ecdef9ad448 0.1s done
+#55 exporting manifest list sha256:a3345fb244a8278f93e3168cd2e963878339a4b81fdf1804969e3f12c5a8eec3
+#55 ...
+
+#56 [products 1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#56 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.2s done
+#56 DONE 0.2s
+
+#54 [products internal] load build context
+#54 transferring context: 1.47kB 0.0s done
+#54 DONE 0.0s
+
+#57 [products 4/6] RUN pip install --no-cache-dir -r requirements.txt
+#57 CACHED
+
+#58 [products 5/6] COPY app ./app
+#58 CACHED
+
+#59 [products 3/6] COPY requirements.txt ./
+#59 CACHED
+
+#60 [products 2/6] WORKDIR /app
+#60 CACHED
+
+#61 [products 6/6] RUN useradd --system app
+#61 CACHED
+
+#55 [orders] exporting to image
+#55 exporting manifest list sha256:a3345fb244a8278f93e3168cd2e963878339a4b81fdf1804969e3f12c5a8eec3 0.1s done
+#55 naming to docker.io/library/secureshop-repro-20261210094256-orders:latest 0.0s done
+#55 unpacking to docker.io/library/secureshop-repro-20261210094256-orders:latest
+#55 unpacking to docker.io/library/secureshop-repro-20261210094256-orders:latest 0.0s done
+#55 DONE 0.5s
+
+#62 [users] exporting to image
+#62 exporting layers done
+#62 exporting manifest sha256:77848493f93cf9d4bc5731fcd9c00b944d38d98f8e3a2cd7f8d0c94cd9870f0d 0.0s done
+#62 exporting config sha256:ebc84095baf847ed25004dab148ba18a8043684a225f8cf6997e148cc0470fb3 0.0s done
+#62 exporting attestation manifest sha256:de570f6d680027f78799058562c3e88c1304422b56224460591728a4bd379679 0.1s done
+#62 exporting manifest list sha256:d842a2800f44150ab1125d26f934c5880b6e7d6b51f07fb5f5d2f3a05d256f38 0.1s done
+#62 naming to docker.io/library/secureshop-repro-20261210094256-users:latest 0.1s done
+#62 unpacking to docker.io/library/secureshop-repro-20261210094256-users:latest 0.1s done
+#62 DONE 0.5s
+
+#63 [frontend] exporting to image
+#63 exporting layers done
+#63 exporting manifest sha256:30c646f682bdf475a06174ac8e6e15efadb76dae82cdb5442e15b6ed1e265f69 0.0s done
+#63 exporting config sha256:36f29bf1e928a932a81cd5a0b02957066377c542896ad3f05a67b155aa345622 0.1s done
+#63 exporting attestation manifest sha256:94ebf2d81b6e92ac876840eae0cd6554ac5de611271394239ceb0d8954cb64cd 0.1s done
+#63 exporting manifest list sha256:4ebc311e39a77a9409909a33ffcb3aa4b2e8f88a08baa83fc760fbdd9a133287 0.1s done
+#63 naming to docker.io/library/secureshop-repro-20261210094256-frontend:latest 0.0s done
+#63 unpacking to docker.io/library/secureshop-repro-20261210094256-frontend:latest 0.0s done
+#63 DONE 0.5s
+
+#64 [products] exporting to image
+#64 exporting layers done
+#64 exporting manifest sha256:4867109cf551967ef91f9b114ce5086de06eee613e213c8aef8942c901a2dad5 0.0s done
+#64 exporting config sha256:6e732ad8c4259d4d1720d7ffa100d720eeda964781aebb647a4bdff24c15009c 0.0s done
+#64 exporting attestation manifest sha256:095e5ef0418aefe2fb8d8296d89636261567847505b2441333653a5239ef36d9 0.1s done
+#64 exporting manifest list sha256:35af82cd5af6786d49f8757ebb41b865a0fb36256ae3489591c766cc95ec85f1
+#64 exporting manifest list sha256:35af82cd5af6786d49f8757ebb41b865a0fb36256ae3489591c766cc95ec85f1 0.0s done
+#64 naming to docker.io/library/secureshop-repro-20261210094256-products:latest done
+#64 unpacking to docker.io/library/secureshop-repro-20261210094256-products:latest 0.0s done
+#64 DONE 0.3s
+
+#65 [gateway] resolving provenance for metadata file
+#65 DONE 0.2s
+
+#66 [products] resolving provenance for metadata file
+#66 DONE 0.0s
+
+#67 [frontend] resolving provenance for metadata file
+#67 DONE 0.2s
+
+#68 [orders] resolving provenance for metadata file
+#68 DONE 0.1s
+
+#69 [users] resolving provenance for metadata file
+#69 DONE 0.4s
+ Image secureshop-repro-20261210094256-users Built 
+ Image secureshop-repro-20261210094256-frontend Built 
+ Image secureshop-repro-20261210094256-orders Built 
+ Image secureshop-repro-20261210094256-products Built 
+ Image secureshop-repro-20261210094256-gateway Built 
+ Network secureshop-repro-20261210094256_default Creating 
+ Network secureshop-repro-20261210094256_default Creating 
+ Volume secureshop-repro-20261210094256_users-data Creating 
+ Volume secureshop-repro-20261210094256_users-data Creating 
+ Volume secureshop-repro-20261210094256_product-data Creating 
+ Volume secureshop-repro-20261210094256_product-data Creating 
+ Volume secureshop-repro-20261210094256_order-data Creating 
+ Volume secureshop-repro-20261210094256_order-data Creating 
+ Volume secureshop-repro-20261210094256_product-data Created 
+ Volume secureshop-repro-20261210094256_product-data Created 
+ Volume secureshop-repro-20261210094256_order-data Created 
+ Volume secureshop-repro-20261210094256_order-data Created 
+ Volume secureshop-repro-20261210094256_users-data Created 
+ Volume secureshop-repro-20261210094256_users-data Created 
+ Network secureshop-repro-20261210094256_default Created 
+ Network secureshop-repro-20261210094256_default Created 
+ Container secureshop-repro-20261210094256-order-db-1 Creating 
+ Container secureshop-repro-20261210094256-users-db-1 Creating 
+ Container secureshop-repro-20261210094256-product-db-1 Creating 
+ Container secureshop-repro-20261210094256-order-db-1 Created 
+ Container secureshop-repro-20261210094256-orders-1 Creating 
+ Container secureshop-repro-20261210094256-users-db-1 Created 
+ Container secureshop-repro-20261210094256-users-1 Creating 
+ Container secureshop-repro-20261210094256-product-db-1 Created 
+ Container secureshop-repro-20261210094256-orders-1 Created 
+ Container secureshop-repro-20261210094256-users-1 Created 
+ Container secureshop-repro-20261210094256-frontend-1 Creating 
+ Container secureshop-repro-20261210094256-products-1 Creating 
+ Container secureshop-repro-20261210094256-frontend-1 Created 
+ Container secureshop-repro-20261210094256-products-1 Created 
+ Container secureshop-repro-20261210094256-gateway-1 Creating 
+ Container secureshop-repro-20261210094256-gateway-1 Created 
+ Container secureshop-repro-20261210094256-order-db-1 Starting 
+ Container secureshop-repro-20261210094256-users-db-1 Starting 
+ Container secureshop-repro-20261210094256-product-db-1 Starting 
+ Container secureshop-repro-20261210094256-order-db-1 Started 
+ Container secureshop-repro-20261210094256-order-db-1 Waiting 
+ Container secureshop-repro-20261210094256-users-db-1 Started 
+ Container secureshop-repro-20261210094256-users-db-1 Waiting 
+ Container secureshop-repro-20261210094256-product-db-1 Started 
+ Container secureshop-repro-20261210094256-users-db-1 Healthy 
+ Container secureshop-repro-20261210094256-users-1 Starting 
+ Container secureshop-repro-20261210094256-users-1 Started 
+ Container secureshop-repro-20261210094256-users-1 Waiting 
+ Container secureshop-repro-20261210094256-product-db-1 Waiting 
+ Container secureshop-repro-20261210094256-users-1 Waiting 
+ Container secureshop-repro-20261210094256-product-db-1 Healthy 
+ Container secureshop-repro-20261210094256-users-1 Healthy 
+ Container secureshop-repro-20261210094256-products-1 Starting 
+ Container secureshop-repro-20261210094256-users-1 Healthy 
+ Container secureshop-repro-20261210094256-frontend-1 Starting 
+ Container secureshop-repro-20261210094256-products-1 Started 
+ Container secureshop-repro-20261210094256-frontend-1 Started 
+ Container secureshop-repro-20261210094256-order-db-1 Healthy 
+ Container secureshop-repro-20261210094256-orders-1 Starting 
+ Container secureshop-repro-20261210094256-orders-1 Started 
+ Container secureshop-repro-20261210094256-users-1 Waiting 
+ Container secureshop-repro-20261210094256-products-1 Waiting 
+ Container secureshop-repro-20261210094256-orders-1 Waiting 
+ Container secureshop-repro-20261210094256-frontend-1 Waiting 
+ Container secureshop-repro-20261210094256-users-1 Healthy 
+ Container secureshop-repro-20261210094256-products-1 Healthy 
+ Container secureshop-repro-20261210094256-frontend-1 Healthy 
+ Container secureshop-repro-20261210094256-orders-1 Healthy 
+ Container secureshop-repro-20261210094256-gateway-1 Starting 
+ Container secureshop-repro-20261210094256-gateway-1 Started 
+ Container secureshop-repro-20261210094256-users-1 Waiting 
+ Container secureshop-repro-20261210094256-order-db-1 Waiting 
+ Container secureshop-repro-20261210094256-products-1 Waiting 
+ Container secureshop-repro-20261210094256-users-db-1 Waiting 
+ Container secureshop-repro-20261210094256-product-db-1 Waiting 
+ Container secureshop-repro-20261210094256-orders-1 Waiting 
+ Container secureshop-repro-20261210094256-frontend-1 Waiting 
+ Container secureshop-repro-20261210094256-gateway-1 Waiting 
+ Container secureshop-repro-20261210094256-products-1 Healthy 
+ Container secureshop-repro-20261210094256-order-db-1 Healthy 
+ Container secureshop-repro-20261210094256-users-1 Healthy 
+ Container secureshop-repro-20261210094256-users-db-1 Healthy 
+ Container secureshop-repro-20261210094256-orders-1 Healthy 
+ Container secureshop-repro-20261210094256-frontend-1 Healthy 
+ Container secureshop-repro-20261210094256-product-db-1 Healthy 
+ Container secureshop-repro-20261210094256-gateway-1 Healthy 
+NAME                                           IMAGE                                      COMMAND                  SERVICE      CREATED          STATUS                    PORTS
+secureshop-repro-20261210094256-frontend-1     secureshop-repro-20261210094256-frontend   "docker-entrypoint.s…"   frontend     39 seconds ago   Up 25 seconds (healthy)   3000/tcp
+secureshop-repro-20261210094256-gateway-1      secureshop-repro-20261210094256-gateway    "/entrypoint.sh trae…"   gateway      38 seconds ago   Up 11 seconds (healthy)   127.0.0.1:8089->8088/tcp
+secureshop-repro-20261210094256-order-db-1     mysql:8.4                                  "docker-entrypoint.s…"   order-db     39 seconds ago   Up 37 seconds (healthy)   3306/tcp, 33060/tcp
+secureshop-repro-20261210094256-orders-1       secureshop-repro-20261210094256-orders     "java -jar /app/orde…"   orders       39 seconds ago   Up 22 seconds (healthy)   8080/tcp
+secureshop-repro-20261210094256-product-db-1   postgres:16-alpine                         "docker-entrypoint.s…"   product-db   39 seconds ago   Up 37 seconds (healthy)   5432/tcp
+secureshop-repro-20261210094256-products-1     secureshop-repro-20261210094256-products   "uvicorn app.main:ap…"   products     39 seconds ago   Up 26 seconds (healthy)   8000/tcp
+secureshop-repro-20261210094256-users-1        secureshop-repro-20261210094256-users      "docker-entrypoint.s…"   users        39 seconds ago   Up 31 seconds (healthy)   3001/tcp
+secureshop-repro-20261210094256-users-db-1     postgres:18-alpine                         "docker-entrypoint.s…"   users-db     39 seconds ago   Up 37 seconds (healthy)   5432/tcp
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[NestFactory] [39m[32mStarting Nest application...[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +28ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mPassportModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigHostModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +3ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mConfigModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mThrottlerModule dependencies initialized[39m[38;5;3m +35ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mJwtModule dependencies initialized[39m[38;5;3m +1ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAppModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmCoreModule dependencies initialized[39m[38;5;3m +221ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mTypeOrmModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mMenusModule dependencies initialized[39m[38;5;3m +2ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mModulosModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUserRolesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mAuthModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mUsersModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[InstanceLoader] [39m[32mRolesModule dependencies initialized[39m[38;5;3m +0ms[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m========================================[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mIniciando siembra de base de datos...[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m========================================[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRegistrando roles...[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol disponible: ADMIN[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol disponible: CLIENTE[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:42 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol disponible: OPERADOR[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mMódulo Administración y menús disponibles para ADMIN[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRegistrando usuarios...[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mCreando usuario: jperez[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mUsuario disponible: jperez[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol ADMIN asignado a jperez[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mCreando usuario: mgomez[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mUsuario disponible: mgomez[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol CLIENTE asignado a mgomez[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mCreando usuario: cvega[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mUsuario disponible: cvega[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol CLIENTE asignado a cvega[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol OPERADOR asignado a cvega[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mCreando usuario: amendoza[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mUsuario disponible: amendoza[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol OPERADOR asignado a amendoza[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mCreando usuario: lcastro[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mUsuario disponible: lcastro[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRol CLIENTE asignado a lcastro[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m========================================[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mSIEMBRA COMPLETADA CORRECTAMENTE[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m========================================[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mUsuarios activos en BD: 5[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mRoles activos en BD: 3[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32mAsignaciones usuario-rol: 6[39m
+[32m[Nest] 94  - [39m12/10/2026, 2:43:43 PM [32m    LOG[39m [38;5;3m[DatabaseSeed] [39m[32m========================================[39m
+
+======================================
+🌱 Iniciando siembra de Product Service
+======================================
+📂 Registrando categorías...
+   ✅ Categoría creada: TEC - Tecnología
+   ✅ Categoría creada: PER - Periféricos
+   ✅ Categoría creada: ACC - Accesorios
+   ✅ Categoría creada: RED - Redes
+   ✅ Categoría creada: ALM - Almacenamiento
+📦 Registrando productos...
+   ✅ Producto creado: PROD-001 - Laptop Lenovo ThinkPad
+   ✅ Producto creado: PROD-002 - Mouse Inalámbrico
+   ✅ Producto creado: PROD-003 - Teclado Mecánico
+   ✅ Producto creado: PROD-004 - Router WiFi 6
+   ✅ Producto creado: PROD-005 - SSD 1TB
+🔗 Registrando relaciones producto-categoría...
+   ✅ PROD-001 → TEC
+   ✅ PROD-002 → TEC
+   ✅ PROD-002 → PER
+   ✅ PROD-002 → ACC
+   ✅ PROD-003 → TEC
+   ✅ PROD-003 → PER
+   ✅ PROD-004 → TEC
+   ✅ PROD-004 → RED
+   ✅ PROD-005 → TEC
+   ✅ PROD-005 → ALM
+======================================
+✅ Siembra completada correctamente
+📂 Categorías: 5
+📦 Productos: 5
+🔗 Relaciones configuradas: 10
+======================================
+
+{"seed": "ok", "orderId": "fbb95437-0034-4ab8-9358-9f55727544ee", "total": 51.8, "items": 1}
+{"passed": 12, "failed": 0, "evidence": "DocumentacionExamenPilaguanoAndrade\\evidencias\\repro-smoke-e2e.json"}
+REPRODUCCION DESDE BASE VACIA: CORRECTA
+ Container secureshop-repro-20261210094256-gateway-1 Stopping 
+ Container secureshop-repro-20261210094256-gateway-1 Stopped 
+ Container secureshop-repro-20261210094256-gateway-1 Removing 
+ Container secureshop-repro-20261210094256-gateway-1 Removed 
+ Container secureshop-repro-20261210094256-frontend-1 Stopping 
+ Container secureshop-repro-20261210094256-products-1 Stopping 
+ Container secureshop-repro-20261210094256-orders-1 Stopping 
+ Container secureshop-repro-20261210094256-frontend-1 Stopped 
+ Container secureshop-repro-20261210094256-frontend-1 Removing 
+ Container secureshop-repro-20261210094256-frontend-1 Removed 
+ Container secureshop-repro-20261210094256-orders-1 Stopped 
+ Container secureshop-repro-20261210094256-orders-1 Removing 
+ Container secureshop-repro-20261210094256-orders-1 Removed 
+ Container secureshop-repro-20261210094256-order-db-1 Stopping 
+ Container secureshop-repro-20261210094256-products-1 Stopped 
+ Container secureshop-repro-20261210094256-products-1 Removing 
+ Container secureshop-repro-20261210094256-products-1 Removed 
+ Container secureshop-repro-20261210094256-users-1 Stopping 
+ Container secureshop-repro-20261210094256-product-db-1 Stopping 
+ Container secureshop-repro-20261210094256-users-1 Stopped 
+ Container secureshop-repro-20261210094256-users-1 Removing 
+ Container secureshop-repro-20261210094256-users-1 Removed 
+ Container secureshop-repro-20261210094256-users-db-1 Stopping 
+ Container secureshop-repro-20261210094256-product-db-1 Stopped 
+ Container secureshop-repro-20261210094256-product-db-1 Removing 
+ Container secureshop-repro-20261210094256-product-db-1 Removed 
+ Container secureshop-repro-20261210094256-users-db-1 Stopped 
+ Container secureshop-repro-20261210094256-users-db-1 Removing 
+ Container secureshop-repro-20261210094256-users-db-1 Removed 
+ Container secureshop-repro-20261210094256-order-db-1 Stopped 
+ Container secureshop-repro-20261210094256-order-db-1 Removing 
+ Container secureshop-repro-20261210094256-order-db-1 Removed 
+ Network secureshop-repro-20261210094256_default Removing 
+ Volume secureshop-repro-20261210094256_users-data Removing 
+ Volume secureshop-repro-20261210094256_product-data Removing 
+ Volume secureshop-repro-20261210094256_order-data Removing 
+ Volume secureshop-repro-20261210094256_product-data Removed 
+ Volume secureshop-repro-20261210094256_users-data Removed 
+ Volume secureshop-repro-20261210094256_order-data Removed 
+ Network secureshop-repro-20261210094256_default Removed 

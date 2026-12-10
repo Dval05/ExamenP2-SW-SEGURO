@@ -1,0 +1,162 @@
+ Image postgres:18-alpine Pulling 
+ ff20e7612387 Pulling fs layer 0B
+ 61ff50019efc Pulling fs layer 0B
+ 343183f09c16 Pulling fs layer 0B
+ 79d1b712a76a Pulling fs layer 0B
+ 249e1faf4d1b Pulling fs layer 0B
+ a96b21e6e66e Pulling fs layer 0B
+ 72cf26599707 Pulling fs layer 0B
+ 8aff0b402adc Download complete 0B
+ 343183f09c16 Download complete 0B
+ 343183f09c16 Extracting 1B
+ 95636177d944 Download complete 0B
+ 61ff50019efc Download complete 0B
+ 343183f09c16 Pull complete 0B
+ ff20e7612387 Download complete 0B
+ 79d1b712a76a Downloading 19.01kB
+ a96b21e6e66e Downloading 2.097MB
+ 79d1b712a76a Download complete 0B
+ a96b21e6e66e Downloading 4.194MB
+ a96b21e6e66e Downloading 6.291MB
+ 72cf26599707 Download complete 0B
+ a96b21e6e66e Downloading 8.389MB
+ a96b21e6e66e Downloading 9.437MB
+ a96b21e6e66e Downloading 10.49MB
+ a96b21e6e66e Downloading 13.63MB
+ a96b21e6e66e Downloading 15.73MB
+ 249e1faf4d1b Download complete 0B
+ a96b21e6e66e Downloading 17.83MB
+ 61ff50019efc Pull complete 0B
+ 249e1faf4d1b Pull complete 0B
+ a96b21e6e66e Downloading 20.97MB
+ a96b21e6e66e Downloading 23.9MB
+ a96b21e6e66e Downloading 26.21MB
+ a96b21e6e66e Downloading 27.26MB
+ a96b21e6e66e Downloading 30.41MB
+ a96b21e6e66e Downloading 32.51MB
+ a96b21e6e66e Downloading 34.6MB
+ a96b21e6e66e Downloading 37.75MB
+ a96b21e6e66e Downloading 39.85MB
+ a96b21e6e66e Downloading 41.94MB
+ a96b21e6e66e Downloading 44.04MB
+ a96b21e6e66e Downloading 46.14MB
+ a96b21e6e66e Downloading 48.23MB
+ a96b21e6e66e Downloading 50.33MB
+ a96b21e6e66e Downloading 52.43MB
+ a96b21e6e66e Downloading 54.53MB
+ a96b21e6e66e Downloading 56.62MB
+ a96b21e6e66e Downloading 58.72MB
+ a96b21e6e66e Downloading 60.82MB
+ a96b21e6e66e Downloading 62.91MB
+ a96b21e6e66e Downloading 66.06MB
+ a96b21e6e66e Downloading 68.16MB
+ a96b21e6e66e Downloading 70.25MB
+ a96b21e6e66e Downloading 72.35MB
+ a96b21e6e66e Downloading 73.4MB
+ a96b21e6e66e Downloading 75.5MB
+ a96b21e6e66e Downloading 77.59MB
+ a96b21e6e66e Downloading 78.64MB
+ a96b21e6e66e Downloading 80.61MB
+ a96b21e6e66e Downloading 81.79MB
+ a96b21e6e66e Downloading 83.89MB
+ a96b21e6e66e Downloading 85.32MB
+ a96b21e6e66e Downloading 86.91MB
+ a96b21e6e66e Downloading 88.08MB
+ a96b21e6e66e Downloading 88.08MB
+ a96b21e6e66e Downloading 89.13MB
+ a96b21e6e66e Downloading 90.18MB
+ a96b21e6e66e Downloading 92.27MB
+ a96b21e6e66e Downloading 92.27MB
+ a96b21e6e66e Downloading 93.32MB
+ a96b21e6e66e Downloading 94.37MB
+ a96b21e6e66e Downloading 95.42MB
+ a96b21e6e66e Downloading 96.47MB
+ a96b21e6e66e Downloading 96.47MB
+ a96b21e6e66e Downloading 97.52MB
+ a96b21e6e66e Downloading 98.57MB
+ a96b21e6e66e Downloading 100.7MB
+ a96b21e6e66e Downloading 101.7MB
+ a96b21e6e66e Downloading 102.8MB
+ a96b21e6e66e Downloading 103.8MB
+ a96b21e6e66e Downloading 103.8MB
+ a96b21e6e66e Downloading 104.9MB
+ a96b21e6e66e Downloading 104.9MB
+ a96b21e6e66e Downloading 104.9MB
+ a96b21e6e66e Downloading 105.9MB
+ a96b21e6e66e Downloading 105.9MB
+ a96b21e6e66e Downloading 107MB
+ a96b21e6e66e Downloading 108MB
+ a96b21e6e66e Downloading 108MB
+ a96b21e6e66e Downloading 109.1MB
+ a96b21e6e66e Downloading 109.1MB
+ a96b21e6e66e Downloading 110.1MB
+ a96b21e6e66e Downloading 111.1MB
+ a96b21e6e66e Downloading 112.2MB
+ a96b21e6e66e Downloading 113.2MB
+ a96b21e6e66e Downloading 113.2MB
+ a96b21e6e66e Downloading 113.2MB
+ a96b21e6e66e Downloading 114.3MB
+ a96b21e6e66e Downloading 115.3MB
+ a96b21e6e66e Downloading 116.4MB
+ a96b21e6e66e Downloading 117.4MB
+ a96b21e6e66e Downloading 118.2MB
+ a96b21e6e66e Download complete 0B
+ a96b21e6e66e Extracting 1B
+ a96b21e6e66e Extracting 1B
+ a96b21e6e66e Extracting 1B
+ a96b21e6e66e Extracting 1B
+ a96b21e6e66e Extracting 1B
+ a96b21e6e66e Extracting 1B
+ a96b21e6e66e Extracting 1B
+ a96b21e6e66e Extracting 1B
+ a96b21e6e66e Extracting 1B
+ a96b21e6e66e Extracting 1B
+ a96b21e6e66e Extracting 2B
+ a96b21e6e66e Extracting 2B
+ a96b21e6e66e Extracting 2B
+ a96b21e6e66e Extracting 2B
+ a96b21e6e66e Extracting 2B
+ a96b21e6e66e Extracting 2B
+ a96b21e6e66e Extracting 2B
+ a96b21e6e66e Extracting 2B
+ a96b21e6e66e Extracting 2B
+ a96b21e6e66e Extracting 2B
+ a96b21e6e66e Extracting 2B
+ a96b21e6e66e Extracting 3B
+ a96b21e6e66e Extracting 3B
+ a96b21e6e66e Extracting 3B
+ a96b21e6e66e Extracting 3B
+ a96b21e6e66e Extracting 4B
+ a96b21e6e66e Extracting 4B
+ a96b21e6e66e Extracting 4B
+ a96b21e6e66e Extracting 4B
+ a96b21e6e66e Extracting 4B
+ a96b21e6e66e Extracting 4B
+ a96b21e6e66e Extracting 4B
+ a96b21e6e66e Extracting 4B
+ a96b21e6e66e Extracting 4B
+ a96b21e6e66e Extracting 4B
+ a96b21e6e66e Extracting 4B
+ a96b21e6e66e Extracting 4B
+ a96b21e6e66e Extracting 5B
+ a96b21e6e66e Extracting 5B
+ a96b21e6e66e Extracting 5B
+ a96b21e6e66e Extracting 5B
+ a96b21e6e66e Extracting 5B
+ a96b21e6e66e Extracting 5B
+ a96b21e6e66e Extracting 5B
+ a96b21e6e66e Extracting 5B
+ a96b21e6e66e Extracting 5B
+ a96b21e6e66e Extracting 5B
+ a96b21e6e66e Extracting 6B
+ a96b21e6e66e Extracting 6B
+ a96b21e6e66e Extracting 6B
+ a96b21e6e66e Extracting 6B
+ a96b21e6e66e Extracting 6B
+ a96b21e6e66e Extracting 6B
+ 79d1b712a76a Extracting 1B
+ a96b21e6e66e Pull complete 0B
+ ff20e7612387 Pull complete 0B
+ 79d1b712a76a Pull complete 0B
+ 72cf26599707 Pull complete 0B
+ Image postgres:18-alpine Pulled 

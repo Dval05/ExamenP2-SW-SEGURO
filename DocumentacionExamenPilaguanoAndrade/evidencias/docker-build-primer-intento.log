@@ -1,0 +1,854 @@
+ Image secureshop-examen-p2-orders Building 
+ Image secureshop-examen-p2-users Building 
+ Image secureshop-examen-p2-products Building 
+#1 [internal] load local bake definitions
+#1 reading from stdin 1.83kB done
+#1 DONE 0.0s
+
+#2 [products internal] load build definition from Dockerfile
+#2 transferring dockerfile: 347B 0.0s done
+#2 DONE 0.1s
+
+#3 [users internal] load build definition from Dockerfile
+#3 transferring dockerfile: 504B 0.0s done
+#3 DONE 0.1s
+
+#4 [orders internal] load build definition from Dockerfile
+#4 transferring dockerfile: 520B done
+#4 DONE 0.1s
+
+#5 [orders internal] load metadata for docker.io/library/eclipse-temurin:21-jre
+#5 ...
+
+#6 [auth] library/eclipse-temurin:pull token for registry-1.docker.io
+#6 DONE 0.0s
+
+#7 [auth] library/maven:pull token for registry-1.docker.io
+#7 DONE 0.0s
+
+#8 [auth] library/node:pull token for registry-1.docker.io
+#8 DONE 0.0s
+
+#9 [auth] library/python:pull token for registry-1.docker.io
+#9 DONE 0.0s
+
+#10 [orders internal] load metadata for docker.io/library/maven:3.9-eclipse-temurin-21
+#10 ...
+
+#11 [products internal] load metadata for docker.io/library/python:3.12-slim
+#11 ...
+
+#10 [orders internal] load metadata for docker.io/library/maven:3.9-eclipse-temurin-21
+#10 DONE 9.9s
+
+#12 [users internal] load metadata for docker.io/library/node:24-bookworm-slim
+#12 DONE 9.9s
+
+#5 [orders internal] load metadata for docker.io/library/eclipse-temurin:21-jre
+#5 DONE 9.9s
+
+#13 [users internal] load .dockerignore
+#13 transferring context: 98B 0.0s done
+#13 DONE 0.0s
+
+#14 [orders internal] load .dockerignore
+#14 transferring context: 75B 0.0s done
+#14 DONE 0.1s
+
+#15 [users internal] load build context
+#15 DONE 0.0s
+
+#16 [orders internal] load build context
+#16 DONE 0.0s
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 resolve docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8 0.0s done
+#17 DONE 0.0s
+
+#18 [orders build 1/5] FROM docker.io/library/maven:3.9-eclipse-temurin-21@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320
+#18 resolve docker.io/library/maven:3.9-eclipse-temurin-21@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320
+#18 ...
+
+#11 [products internal] load metadata for docker.io/library/python:3.12-slim
+#11 DONE 10.1s
+
+#18 [orders build 1/5] FROM docker.io/library/maven:3.9-eclipse-temurin-21@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320
+#18 resolve docker.io/library/maven:3.9-eclipse-temurin-21@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320 0.0s done
+#18 ...
+
+#19 [products internal] load .dockerignore
+#19 transferring context: 108B 0.0s done
+#19 DONE 0.1s
+
+#20 [products internal] load build context
+#20 DONE 0.0s
+
+#16 [orders internal] load build context
+#16 transferring context: 40.00kB 0.1s done
+#16 DONE 0.2s
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 DONE 0.3s
+
+#21 [products 1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#21 resolve docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016 0.0s done
+#21 ...
+
+#15 [users internal] load build context
+#15 transferring context: 382.06kB 0.3s done
+#15 DONE 0.4s
+
+#20 [products internal] load build context
+#20 transferring context: 60.08kB 0.1s done
+#20 DONE 0.2s
+
+#21 [products 1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#21 DONE 0.3s
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b54500babeb9eebe5d49d713ab0a60d09103909079fbd2c51458c5ac00a302e4 0B / 1.71MB 0.2s
+#17 sha256:c08859d11dfd17e559029f47b5a0ad7923e4985f56f0083439c7f935f97b72e8 0B / 449B 0.2s
+#17 sha256:27e98448a7009784b903749e5ae4a750cb1f64475ede66e1e555a8a0d327e635 0B / 3.31kB 0.2s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 0B / 51.31MB 0.2s
+#17 sha256:c08859d11dfd17e559029f47b5a0ad7923e4985f56f0083439c7f935f97b72e8 449B / 449B 3.8s done
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 0B / 28.25MB 0.2s
+#17 sha256:27e98448a7009784b903749e5ae4a750cb1f64475ede66e1e555a8a0d327e635 3.31kB / 3.31kB 4.3s done
+#17 sha256:b54500babeb9eebe5d49d713ab0a60d09103909079fbd2c51458c5ac00a302e4 0B / 1.71MB 5.3s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 0B / 51.31MB 5.3s
+#17 sha256:b54500babeb9eebe5d49d713ab0a60d09103909079fbd2c51458c5ac00a302e4 1.05MB / 1.71MB 8.8s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 0B / 28.25MB 5.2s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 resolve docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b 0.0s done
+#22 sha256:8b57624ddccb995b389eece328582f77c3eac860d97b85518ee91e4b44e4852d 2.46kB / 2.46kB 1.6s done
+#22 sha256:e47a06f485bbdbc76e9878afd041f0bf74d0384807c52c8973c09eb4f460ed9e 158B / 158B 1.4s done
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 0B / 53.23MB 2.3s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 ...
+
+#21 [products 1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#21 ...
+
+#18 [orders build 1/5] FROM docker.io/library/maven:3.9-eclipse-temurin-21@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320
+#18 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 0B / 51.31MB 10.5s
+#17 sha256:b54500babeb9eebe5d49d713ab0a60d09103909079fbd2c51458c5ac00a302e4 1.71MB / 1.71MB 12.4s done
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 1.05MB / 28.25MB 10.3s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 0B / 51.31MB 15.6s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 1.05MB / 28.25MB 15.4s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 3.15MB / 53.23MB 12.6s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 0B / 20.14MB 7.7s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 0B / 51.31MB 20.7s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 2.10MB / 28.25MB 20.6s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 1.05MB / 51.31MB 25.8s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 2.10MB / 28.25MB 25.7s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 8.39MB / 53.23MB 23.0s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 0B / 20.14MB 18.0s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 1.05MB / 51.31MB 30.9s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 2.10MB / 28.25MB 30.8s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 1.05MB / 51.31MB 36.0s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 2.10MB / 28.25MB 35.8s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 8.39MB / 53.23MB 33.1s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 0B / 20.14MB 28.0s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 1.05MB / 51.31MB 41.1s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 2.10MB / 28.25MB 40.9s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 1.05MB / 51.31MB 46.2s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 2.10MB / 28.25MB 46.0s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 8.39MB / 53.23MB 43.2s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 0B / 20.14MB 38.2s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 1.05MB / 51.31MB 51.3s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 3.15MB / 28.25MB 51.1s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 2.10MB / 51.31MB 56.4s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 4.19MB / 28.25MB 56.2s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 10.49MB / 53.23MB 53.4s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 1.05MB / 20.14MB 48.3s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 3.15MB / 51.31MB 61.5s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 6.29MB / 28.25MB 60.7s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 4.19MB / 51.31MB 66.6s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 6.29MB / 28.25MB 65.8s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 12.58MB / 53.23MB 63.4s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 3.15MB / 20.14MB 58.5s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 5.24MB / 51.31MB 71.7s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 7.34MB / 28.25MB 70.9s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 5.24MB / 51.31MB 76.8s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 7.34MB / 28.25MB 76.0s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 13.63MB / 53.23MB 73.6s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 3.15MB / 20.14MB 68.5s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 6.29MB / 51.31MB 81.9s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 8.39MB / 28.25MB 81.1s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 6.29MB / 51.31MB 87.0s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 8.39MB / 28.25MB 86.2s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 14.68MB / 53.23MB 83.7s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 4.19MB / 20.14MB 78.6s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 7.34MB / 51.31MB 92.1s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 8.39MB / 28.25MB 91.3s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 7.34MB / 51.31MB 97.2s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 9.44MB / 28.25MB 96.4s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 14.68MB / 53.23MB 93.7s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 5.24MB / 20.14MB 88.8s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 8.39MB / 51.31MB 102.3s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 9.44MB / 28.25MB 101.5s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 8.39MB / 51.31MB 107.4s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 9.44MB / 28.25MB 106.6s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 15.73MB / 53.23MB 104.1s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 5.24MB / 20.14MB 99.1s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 8.39MB / 51.31MB 112.5s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 10.49MB / 28.25MB 111.7s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 9.44MB / 51.31MB 117.6s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 10.49MB / 28.25MB 116.8s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 15.73MB / 53.23MB 114.4s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 6.29MB / 20.14MB 109.5s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 9.44MB / 51.31MB 122.7s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 10.49MB / 28.25MB 121.9s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 9.44MB / 51.31MB 127.8s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 10.49MB / 28.25MB 127.0s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 15.73MB / 53.23MB 124.6s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 6.29MB / 20.14MB 119.5s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 9.44MB / 51.31MB 132.9s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 10.49MB / 28.25MB 132.1s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 9.44MB / 51.31MB 138.0s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 10.49MB / 28.25MB 137.2s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 16.78MB / 53.23MB 134.7s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 6.29MB / 20.14MB 129.6s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 10.49MB / 51.31MB 143.1s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 11.53MB / 28.25MB 142.3s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 11.53MB / 51.31MB 148.2s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 11.53MB / 28.25MB 147.4s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 16.78MB / 53.23MB 144.7s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 7.34MB / 20.14MB 139.6s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 11.53MB / 51.31MB 153.3s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 11.53MB / 28.25MB 152.5s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 11.53MB / 51.31MB 158.4s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 11.53MB / 28.25MB 157.6s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 16.78MB / 53.23MB 154.8s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 7.34MB / 20.14MB 149.8s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 12.58MB / 51.31MB 163.5s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 12.58MB / 28.25MB 162.7s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 12.58MB / 51.31MB 168.6s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 12.58MB / 28.25MB 167.8s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 17.83MB / 53.23MB 165.1s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 7.34MB / 20.14MB 160.2s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 13.63MB / 51.31MB 173.7s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 12.58MB / 28.25MB 172.9s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 13.63MB / 51.31MB 178.8s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 12.58MB / 28.25MB 178.0s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 17.83MB / 53.23MB 175.5s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 8.39MB / 20.14MB 170.5s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 13.63MB / 51.31MB 183.9s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 12.58MB / 28.25MB 183.1s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 14.68MB / 51.31MB 189.0s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 12.58MB / 28.25MB 188.2s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 18.87MB / 53.23MB 185.7s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 8.39MB / 20.14MB 180.6s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 14.68MB / 51.31MB 194.1s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 13.63MB / 28.25MB 193.3s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 15.73MB / 51.31MB 199.2s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 13.63MB / 28.25MB 198.4s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 18.87MB / 53.23MB 195.7s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 9.44MB / 20.14MB 190.6s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 15.73MB / 51.31MB 204.3s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 13.63MB / 28.25MB 203.5s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 15.73MB / 51.31MB 209.4s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 13.63MB / 28.25MB 208.6s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 18.87MB / 53.23MB 205.8s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 10.49MB / 20.14MB 200.7s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 15.73MB / 51.31MB 214.5s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 13.63MB / 28.25MB 213.7s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 16.78MB / 51.31MB 219.6s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 13.63MB / 28.25MB 218.8s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 19.92MB / 53.23MB 215.8s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 10.49MB / 20.14MB 210.7s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 16.78MB / 51.31MB 224.7s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 14.68MB / 28.25MB 223.9s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 16.78MB / 51.31MB 229.8s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 14.68MB / 28.25MB 229.0s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 19.92MB / 53.23MB 225.9s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 10.49MB / 20.14MB 220.8s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 16.78MB / 51.31MB 234.9s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 14.68MB / 28.25MB 234.1s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 17.83MB / 51.31MB 240.0s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 14.68MB / 28.25MB 239.2s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 20.97MB / 53.23MB 235.9s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 11.53MB / 20.14MB 230.8s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 17.83MB / 51.31MB 245.1s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 14.68MB / 28.25MB 244.3s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 17.83MB / 51.31MB 250.2s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 15.73MB / 28.25MB 249.4s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 20.97MB / 53.23MB 246.0s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 11.53MB / 20.14MB 240.9s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 17.83MB / 51.31MB 255.3s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 15.73MB / 28.25MB 254.5s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 17.83MB / 51.31MB 260.4s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 20.97MB / 53.23MB 256.0s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 11.53MB / 20.14MB 250.9s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 15.73MB / 28.25MB 259.6s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 18.87MB / 51.31MB 265.5s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 15.73MB / 28.25MB 264.7s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 18.87MB / 51.31MB 270.6s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 22.02MB / 53.23MB 266.1s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 12.58MB / 20.14MB 261.0s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 15.73MB / 28.25MB 269.8s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 18.87MB / 51.31MB 275.7s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 15.73MB / 28.25MB 274.9s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 18.87MB / 51.31MB 280.8s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 22.02MB / 53.23MB 276.1s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 12.58MB / 20.14MB 271.2s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 15.73MB / 28.25MB 280.0s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 19.92MB / 51.31MB 285.9s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 16.78MB / 28.25MB 285.1s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 19.92MB / 51.31MB 291.0s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 22.02MB / 53.23MB 286.3s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 12.58MB / 20.14MB 281.2s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 16.78MB / 28.25MB 290.2s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 19.92MB / 51.31MB 296.1s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 16.78MB / 28.25MB 295.3s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 19.92MB / 51.31MB 301.2s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 23.07MB / 53.23MB 296.4s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 13.63MB / 20.14MB 291.3s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 16.78MB / 28.25MB 300.4s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 19.92MB / 51.31MB 306.3s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 16.78MB / 28.25MB 305.5s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 20.97MB / 51.31MB 311.4s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 23.07MB / 53.23MB 306.4s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 13.63MB / 20.14MB 301.5s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 16.78MB / 28.25MB 310.6s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 20.97MB / 51.31MB 316.5s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 17.83MB / 28.25MB 315.7s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 20.97MB / 51.31MB 321.6s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 23.07MB / 53.23MB 316.8s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 13.63MB / 20.14MB 311.8s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 17.83MB / 28.25MB 320.8s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 20.97MB / 51.31MB 326.7s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 17.83MB / 28.25MB 325.9s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 20.97MB / 51.31MB 331.8s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 24.12MB / 53.23MB 327.1s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 13.63MB / 20.14MB 322.2s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 17.83MB / 28.25MB 331.0s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 20.97MB / 51.31MB 336.9s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 17.83MB / 28.25MB 336.1s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 20.97MB / 51.31MB 342.0s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 24.12MB / 53.23MB 337.3s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 13.63MB / 20.14MB 332.2s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 17.83MB / 28.25MB 341.2s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 20.97MB / 51.31MB 347.1s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 17.83MB / 28.25MB 346.3s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 22.02MB / 51.31MB 352.2s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 24.12MB / 53.23MB 347.4s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 14.68MB / 20.14MB 342.3s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 17.83MB / 28.25MB 351.4s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 22.02MB / 51.31MB 357.3s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 18.87MB / 28.25MB 356.5s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 22.02MB / 51.31MB 362.4s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 25.17MB / 53.23MB 357.4s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 14.68MB / 20.14MB 352.3s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 18.87MB / 28.25MB 361.6s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 22.02MB / 51.31MB 367.5s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 18.87MB / 28.25MB 366.7s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 23.07MB / 51.31MB 372.6s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 25.17MB / 53.23MB 367.5s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 14.68MB / 20.14MB 362.5s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 18.87MB / 28.25MB 371.8s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 23.07MB / 51.31MB 377.7s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 19.92MB / 28.25MB 376.9s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 23.07MB / 51.31MB 382.8s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 27.26MB / 53.23MB 377.7s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 15.73MB / 20.14MB 372.6s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 19.92MB / 28.25MB 382.0s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 24.12MB / 51.31MB 387.9s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 20.97MB / 28.25MB 387.1s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 24.12MB / 51.31MB 393.0s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 28.31MB / 53.23MB 387.7s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 15.73MB / 20.14MB 382.6s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 20.97MB / 28.25MB 392.2s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 25.17MB / 51.31MB 398.1s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 20.97MB / 28.25MB 397.3s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 25.17MB / 51.31MB 403.2s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 29.36MB / 53.23MB 397.8s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 16.78MB / 20.14MB 392.7s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 22.02MB / 28.25MB 402.4s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 26.21MB / 51.31MB 408.3s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 23.07MB / 28.25MB 407.5s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 26.21MB / 51.31MB 413.4s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 31.46MB / 53.23MB 407.8s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 17.83MB / 20.14MB 402.7s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 23.07MB / 28.25MB 412.6s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 27.26MB / 51.31MB 418.5s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 24.12MB / 28.25MB 417.7s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 27.26MB / 51.31MB 423.6s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 32.51MB / 53.23MB 417.9s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 18.87MB / 20.14MB 412.8s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 19.92MB / 20.14MB 412.9s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 24.12MB / 28.25MB 422.8s
+#17 ...
+
+#23 [auth] library/eclipse-temurin:pull token for registry-1.docker.io
+#23 DONE 0.0s
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 27.26MB / 51.31MB 428.7s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 25.17MB / 28.25MB 427.9s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 28.31MB / 51.31MB 433.8s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 32.51MB / 53.23MB 428.2s
+#22 sha256:c2d34507a29aed8a4733f9f854cc7e81fa9cb27ee8c29923bfcd8770ff548b99 20.14MB / 20.14MB 415.6s done
+#22 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 0B / 42.17MB 7.5s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 25.17MB / 28.25MB 433.0s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 28.31MB / 51.31MB 438.9s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 26.21MB / 28.25MB 438.1s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 28.31MB / 51.31MB 444.0s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 33.55MB / 53.23MB 438.3s
+#22 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 0B / 42.17MB 17.6s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 26.21MB / 28.25MB 443.2s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 28.31MB / 51.31MB 449.1s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 27.26MB / 28.25MB 448.3s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 28.31MB / 51.31MB 454.2s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 34.60MB / 53.23MB 448.3s
+#22 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 0B / 42.17MB 27.6s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 27.26MB / 28.25MB 453.4s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 29.36MB / 51.31MB 459.3s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 27.26MB / 28.25MB 458.5s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 29.36MB / 51.31MB 464.4s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 34.60MB / 53.23MB 458.4s
+#22 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 0B / 42.17MB 37.7s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 27.26MB / 28.25MB 463.6s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 29.36MB / 51.31MB 469.5s
+#17 sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 28.25MB / 28.25MB 467.0s done
+#17 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4
+#17 extracting sha256:b1dd3d113aab1041fd80cc61d9db7ffbc058f756bf46fc149a0d9aa8b85935f4 0.9s done
+#17 extracting sha256:27e98448a7009784b903749e5ae4a750cb1f64475ede66e1e555a8a0d327e635 0.0s done
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 35.65MB / 53.23MB 466.9s
+#22 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 1.05MB / 42.17MB 46.2s
+#22 sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264 0B / 407B 3.5s
+#22 ...
+
+#24 [auth] library/python:pull token for registry-1.docker.io
+#24 DONE 0.0s
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:061e132f606220c8d42ae98242ab863bbc69f6f6c8c843fe203da74664d22264 407B / 407B 4.0s done
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 29.36MB / 51.31MB 474.7s
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 29.36MB / 51.31MB 479.8s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 35.65MB / 53.23MB 473.5s
+#22 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 2.10MB / 42.17MB 52.9s
+#22 ...
+
+#21 [products 1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#21 sha256:286d8c291daa64125703b22c3d009462bcae0b630eaa16ad5b934502c4917233 248B / 248B 5.7s done
+#21 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 1.05MB / 12.12MB 4.5s
+#21 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 36.70MB / 53.23MB 478.6s
+#22 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 3.15MB / 42.17MB 58.0s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 30.41MB / 51.31MB 490.9s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 36.70MB / 53.23MB 483.7s
+#22 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 3.15MB / 42.17MB 63.1s
+#22 ...
+
+#21 [products 1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#21 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 5.24MB / 12.12MB 14.8s
+#21 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 37.75MB / 53.23MB 488.8s
+#22 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 4.19MB / 42.17MB 68.2s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 31.46MB / 51.31MB 501.1s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 37.75MB / 53.23MB 493.9s
+#22 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 4.19MB / 42.17MB 73.3s
+#22 ...
+
+#21 [products 1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#21 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 8.39MB / 12.12MB 25.2s
+#21 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 37.75MB / 53.23MB 499.0s
+#22 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 4.19MB / 42.17MB 78.4s
+#22 ...
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 sha256:230619265295a29a96298bdf5c900d1ea44b30f47596d221fcd948c53f1ee03f 31.46MB / 51.31MB 511.3s
+#17 ...
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 sha256:7665f818ddd2248c67cdf45e5b8142596baf1092aa85cebb35c24e28133d3ac5 38.80MB / 53.23MB 504.1s
+#22 sha256:07873f573b71b12308b6c7fe38318dd9970613a2c6bc77b3bfe5cb60a7bee04f 5.24MB / 42.17MB 83.5s
+#22 ...
+
+#25 [auth] library/node:pull token for registry-1.docker.io
+#25 DONE 0.0s
+
+#17 [users build 1/7] FROM docker.io/library/node:24-bookworm-slim@sha256:115c0283a4266dd3efe6c0cd3841738842d8fd66fb8b4fd2eebbaee2ff7d27b8
+#17 DONE 515.2s
+
+#22 [orders stage-1 1/4] FROM docker.io/library/eclipse-temurin:21-jre@sha256:deee19a121792ea973a52def16ed7c845f981a594df0d6a2720023b0d1ea256b
+#22 DONE 515.3s
+
+#26 [users build 2/7] WORKDIR /app
+#26 ERROR: short read: expected 51311607 bytes but got 32063655: unexpected EOF
+
+#21 [products 1/6] FROM docker.io/library/python:3.12-slim@sha256:5b5fe805d367f8f5a359ded6ab2652b7f9a206453ee6ee789c0045ba6ec15016
+#21 sha256:e3e428093f5e80791498526d73a46eabf0e69575dc10897cf47aa99120e41712 10.83MB / 12.12MB 34.4s
+#21 sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6 0B / 1.29MB
+#21 ...
+
+#18 [orders build 1/5] FROM docker.io/library/maven:3.9-eclipse-temurin-21@sha256:99e61abcff91a9b1333463bd8451fb18495d6eba9250ac66a338b518f8278320
+#18 sha256:405aa165b3ac61a5d93c2398a95cdd881401cceda86849dde23f6293310b70c0 0B / 154B
+#18 sha256:a466b9e11010eac13b4d1ac50894b683c5fbc95be50dc4dedcdec9c979f98f96 0B / 851B
+#18 sha256:bd0bb49686d38ffc090c15f30d472cdb0354fb8cf46c03f21f4f2764d4e4efcd 0B / 24.96MB
+#18 sha256:1bf7f7b7d02f74fa2a38d4325c84dcaf0e91faae8e30f221d86c841b0c4f6647 0B / 9.36MB
+#18 ...
+
+#27 [auth] library/maven:pull token for registry-1.docker.io
+#27 DONE 0.0s
+
+#28 [auth] library/maven:pull token for registry-1.docker.io
+#28 DONE 0.0s
+
+#29 [orders stage-1 2/4] WORKDIR /app
+#29 ERROR: short read: expected 42167406 bytes but got 5340537: unexpected EOF
+
+#30 [orders build 2/5] WORKDIR /app
+#30 ERROR: failed to copy: httpReadSeeker: failed open: failed to authorize: failed to fetch oauth token: Post "https://auth.docker.io/token": dial tcp 104.18.43.178:443: connectex: An attempt was made to access a socket in a way forbidden by its access permissions.
+
+#31 [products 2/6] WORKDIR /app
+#31 ERROR: failed to copy: httpReadSeeker: failed open: failed to do request: Get "https://registry-1.docker.io/v2/library/python/blobs/sha256:30cf67d7101c07c55eef20970bc403fbde5f8600c2c4c38b4881a2da4fffb0b6": dialing registry-1.docker.io:443 container via direct connection because Docker Desktop has no HTTPS proxy: connecting to registry-1.docker.io:443: dial tcp 100.25.76.100:443: connectex: An attempt was made to access a socket in a way forbidden by its access permissions.
+------
+ > [users build 2/7] WORKDIR /app:
+------
+------
+ > [orders stage-1 2/4] WORKDIR /app:
+------
+------
+ > [orders build 2/5] WORKDIR /app:
+------
+------
+ > [products 2/6] WORKDIR /app:
+------
+Dockerfile:2
+
+--------------------
+
+   1 |     FROM node:24-bookworm-slim AS build
+
+   2 | >>> WORKDIR /app
+
+   3 |     
+
+   4 |     COPY package.json package-lock.json ./
+
+--------------------
+
+Dockerfile:11
+
+--------------------
+
+   9 |     
+
+  10 |     FROM node:24-bookworm-slim
+
+  11 | >>> WORKDIR /app
+
+  12 |     
+
+  13 |     COPY --from=build /app/package.json ./
+
+--------------------
+
+target users: failed to solve: failed to compute cache key: short read: expected 51311607 bytes but got 32063655: unexpected EOF
+

@@ -1,0 +1,34 @@
+
+======================================
+🌱 Iniciando siembra de Product Service
+======================================
+📂 Registrando categorías...
+   ✅ Categoría creada: TEC - Tecnología
+   ✅ Categoría creada: PER - Periféricos
+   ✅ Categoría creada: ACC - Accesorios
+   ✅ Categoría creada: RED - Redes
+   ✅ Categoría creada: ALM - Almacenamiento
+📦 Registrando productos...
+   ✅ Producto creado: PROD-001 - Laptop Lenovo ThinkPad
+   ✅ Producto creado: PROD-002 - Mouse Inalámbrico
+   ✅ Producto creado: PROD-003 - Teclado Mecánico
+   ✅ Producto creado: PROD-004 - Router WiFi 6
+   ✅ Producto creado: PROD-005 - SSD 1TB
+🔗 Registrando relaciones producto-categoría...
+   ✅ PROD-001 → TEC
+   ✅ PROD-002 → TEC
+   ✅ PROD-002 → PER
+   ✅ PROD-002 → ACC
+   ✅ PROD-003 → TEC
+   ✅ PROD-003 → PER
+   ✅ PROD-004 → TEC
+   ✅ PROD-004 → RED
+   ✅ PROD-005 → TEC
+   ✅ PROD-005 → ALM
+======================================
+✅ Siembra completada correctamente
+📂 Categorías: 5
+📦 Productos: 5
+🔗 Relaciones configuradas: 10
+======================================
+

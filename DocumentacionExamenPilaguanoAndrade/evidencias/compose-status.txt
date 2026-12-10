@@ -1,0 +1,8 @@
+SERVICE      STATUS
+gateway      Up 2 minutes (healthy)
+order-db     Up 26 minutes (healthy)
+orders       Up 13 minutes (healthy)
+product-db   Up 27 minutes (healthy)
+products     Up 27 minutes (healthy)
+users        Up 2 minutes (healthy)
+users-db     Up 27 minutes (healthy)

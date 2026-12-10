@@ -1,0 +1,17 @@
+Grants for order_app@%
+GRANT USAGE ON *.* TO `order_app`@`%`
+GRANT SELECT, INSERT ON `order_db`.`order_audit` TO `order_app`@`%`
+GRANT SELECT, INSERT ON `order_db`.`order_items` TO `order_app`@`%`
+GRANT SELECT, INSERT ON `order_db`.`orders` TO `order_app`@`%`
+Table	Create Table
+orders	CREATE TABLE `orders` (\n  `id` char(36) NOT NULL,\n  `user_id` char(36) NOT NULL,\n  `order_status` varchar(20) NOT NULL DEFAULT 'PENDING',\n  `observations` varchar(500) DEFAULT NULL,\n  `total` decimal(14,2) NOT NULL,\n  `version` int NOT NULL DEFAULT '0',\n  `created_at` datetime(6) NOT NULL,\n  `updated_at` datetime(6) NOT NULL,\n  `deleted_at` datetime(6) DEFAULT NULL,\n  PRIMARY KEY (`id`),\n  KEY `idx_order_user_id` (`user_id`),\n  KEY `idx_order_status` (`order_status`),\n  KEY `idx_order_created_at` (`created_at`),\n  CONSTRAINT `ck_order_status` CHECK ((`order_status` in (_latin1'PENDING',_latin1'CONFIRMED',_latin1'COMPLETED',_latin1'CANCELLED'))),\n  CONSTRAINT `ck_order_total` CHECK ((`total` > 0)),\n  CONSTRAINT `ck_order_version` CHECK ((`version` >= 0))\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+Table	Create Table
+order_items	CREATE TABLE `order_items` (\n  `id` char(36) NOT NULL,\n  `order_id` char(36) NOT NULL,\n  `product_id` char(36) NOT NULL,\n  `product_name` varchar(150) NOT NULL,\n  `product_sku` varchar(50) NOT NULL,\n  `unit_price` decimal(14,2) NOT NULL,\n  `quantity` int NOT NULL,\n  `subtotal` decimal(14,2) NOT NULL,\n  PRIMARY KEY (`id`),\n  UNIQUE KEY `uq_order_item` (`order_id`,`product_id`),\n  KEY `idx_order_item_product_id` (`product_id`),\n  CONSTRAINT `fk_items_order` FOREIGN KEY (`order_id`) REFERENCES `orders` (`id`),\n  CONSTRAINT `ck_item_name` CHECK ((char_length(trim(`product_name`)) > 0)),\n  CONSTRAINT `ck_item_price` CHECK ((`unit_price` > 0)),\n  CONSTRAINT `ck_item_quantity` CHECK ((`quantity` between 1 and 100)),\n  CONSTRAINT `ck_item_sku` CHECK ((char_length(trim(`product_sku`)) > 0)),\n  CONSTRAINT `ck_item_subtotal` CHECK (((`subtotal` = (`unit_price` * `quantity`)) and (`subtotal` > 0)))\n) ENGINE=InnoDB DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+Table	Create Table
+order_audit	CREATE TABLE `order_audit` (\n  `id` bigint NOT NULL AUTO_INCREMENT,\n  `order_id` char(36) NOT NULL,\n  `actor_id` char(36) NOT NULL,\n  `correlation_id` varchar(64) NOT NULL,\n  `event_type` varchar(32) NOT NULL,\n  `total` decimal(14,2) NOT NULL,\n  `created_at` timestamp(6) NOT NULL DEFAULT CURRENT_TIMESTAMP(6),\n  PRIMARY KEY (`id`),\n  UNIQUE KEY `uq_audit_creation` (`order_id`,`event_type`),\n  CONSTRAINT `fk_audit_order` FOREIGN KEY (`order_id`) REFERENCES `orders` (`id`),\n  CONSTRAINT `ck_audit_event` CHECK ((`event_type` = _latin1'ORDER_CREATED')),\n  CONSTRAINT `ck_audit_total` CHECK ((`total` > 0))\n) ENGINE=InnoDB AUTO_INCREMENT=3 DEFAULT CHARSET=utf8mb4 COLLATE=utf8mb4_0900_ai_ci
+ordenes
+2
+items
+2
+auditorias
+2
